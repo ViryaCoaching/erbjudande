@@ -722,7 +722,7 @@ ul.clients li { color: var(--dark); border-color: #f0cdb3; background: #fffdf8; 
 .contact-panel h3 { font-family: var(--font-head); margin: 0 0 14px; font-size: 1.1rem; }
 .contact-panel p { color: var(--muted); margin: 0 0 20px; }
 
-.footer--simple { text-align: left; background: var(--orange); color: #2c1a12; }
+.footer--simple { text-align: center; background: var(--orange); color: #2c1a12; }
 .footer--simple p { margin: 0; }
 .footer--simple p + p { color: rgba(44, 26, 18, 0.7) !important; }
 
