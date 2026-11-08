@@ -617,6 +617,82 @@ ul.clients li { color: var(--dark); border-color: #f0cdb3; background: #fffdf8; 
 .cta-band { background: var(--rosa); }
 .cta-band h2, .cta-band p { color: #2c1a12; }
 
+/* ===== Pauspling-inspirerad enkelsidesstruktur (nov 2026) ===== */
+
+.banner-placeholder {
+  width: 100%;
+  height: 50vh;
+  min-height: 320px;
+  max-height: 520px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--beige-card);
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  color: var(--muted);
+  font-family: var(--font-head);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-size: 0.9rem;
+}
+
+.dash-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 12px; }
+.dash-list li { position: relative; padding-left: 20px; color: var(--dark); }
+.dash-list li::before { content: "–"; position: absolute; left: 0; color: var(--orange-deep); font-weight: 700; }
+
+.offer-grid { grid-template-columns: repeat(3, 1fr); }
+.offer {
+  background: none;
+  border: none;
+  border-radius: 0;
+  padding: 0;
+}
+.offer h3 { font-family: var(--font-head); font-size: 1.2rem; margin: 0 0 14px; }
+.offer p { color: var(--dark); margin: 0 0 14px; }
+.offer p.card-sub { margin: 20px 0 10px; }
+
+.about-grid { grid-template-columns: 1.2fr 0.8fr; align-items: start; }
+.quote-box {
+  background: var(--beige-card);
+  border-radius: 4px;
+  padding: 40px;
+}
+.quote-box h3 { font-family: var(--font-head); margin: 0 0 18px; font-size: 1.05rem; }
+.quote-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 22px; }
+.quote-list li { padding-left: 20px; position: relative; color: var(--dark); font-size: 0.98rem; }
+.quote-list li::before { content: "–"; position: absolute; left: 0; color: var(--orange-deep); font-weight: 700; }
+.quote-list cite { display: block; margin-top: 6px; font-style: normal; font-weight: 700; color: #d6336c; font-size: 0.88rem; }
+
+.module-list { max-width: 760px; padding-left: 22px; margin: 20px 0 0; }
+.module-list li { margin-bottom: 14px; font-size: 1.05rem; padding-left: 6px; }
+.module-list li::marker { font-family: var(--font-head); font-weight: 800; color: var(--orange-deep); }
+.module-list strong { color: var(--dark); }
+
+.contact-grid { grid-template-columns: 1fr 1fr; align-items: start; }
+.contact-rows { display: flex; flex-direction: column; gap: 22px; }
+.contact-rows h3 { font-family: var(--font-head); margin: 0 0 4px; font-size: 1.1rem; }
+.contact-rows strong { display: block; font-family: var(--font-head); margin-bottom: 2px; }
+.contact-rows a { color: var(--orange-deep); text-decoration: none; }
+.contact-rows a:hover { text-decoration: underline; }
+.contact-panel {
+  background: var(--beige-card);
+  border-radius: 4px;
+  padding: 40px;
+}
+.contact-panel h3 { font-family: var(--font-head); margin: 0 0 14px; font-size: 1.1rem; }
+.contact-panel p { color: var(--muted); margin: 0 0 20px; }
+
+.footer--simple { text-align: left; }
+.footer--simple p { margin: 0; }
+
+@media (max-width: 860px) {
+  .offer-grid { grid-template-columns: 1fr; }
+  .about-grid { grid-template-columns: 1fr; }
+  .contact-grid { grid-template-columns: 1fr; }
+}
+
 /* Design 1: Energilinjen – ljus bas, en fri orange linje som motiv, raka bilder med förskjuten ram */
 .blob { display: none; }
 .hero { padding-bottom: 150px; }
