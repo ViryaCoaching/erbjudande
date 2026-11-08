@@ -649,10 +649,7 @@ ul.clients li { color: var(--dark); border-color: #f0cdb3; background: #fffdf8; 
 .offer p.card-sub { margin: 20px 0 10px; }
 
 .tier-box {
-  background: rgba(255, 145, 77, 0.12);
-  padding: 32px 36px;
   margin: 28px 0;
-  border-radius: 4px;
 }
 .tier-box > p:first-child { margin-top: 0; }
 .tier-box .module-list { margin-bottom: 0; }
@@ -668,11 +665,9 @@ ul.clients li { color: var(--dark); border-color: #f0cdb3; background: #fffdf8; 
 #hallbar-prestation .card-sub { color: #F9EDE9 !important; }
 #hallbar-prestation .note { color: rgba(249, 237, 233, 0.65); }
 #hallbar-prestation .note a { color: var(--orange); }
-#hallbar-prestation .tier-box {
-  background: rgba(255, 145, 77, 0.16);
-}
 #hallbar-prestation .tier-box > p { color: #F9EDE9; }
-#hallbar-prestation .module-list li::marker { color: var(--orange); }
+#hallbar-prestation .module-list li { border-top-color: rgba(249, 237, 233, 0.25); }
+#hallbar-prestation .module-list li::before { color: #fff; }
 #hallbar-prestation .module-list strong { color: #F9EDE9; }
 
 .about-grid { grid-template-columns: 1.2fr 0.8fr; align-items: start; }
@@ -693,9 +688,23 @@ ul.clients li { color: var(--dark); border-color: #f0cdb3; background: #fffdf8; 
 .quote-list li::before { content: "–"; position: absolute; left: 0; top: 20px; color: var(--orange); font-weight: 700; }
 .quote-list cite { display: block; margin-top: 6px; font-style: normal; font-weight: 700; color: #d6336c; font-size: 0.88rem; }
 
-.module-list { max-width: 760px; padding-left: 22px; margin: 20px 0 0; }
-.module-list li { margin-bottom: 14px; font-size: 1.05rem; padding-left: 6px; }
-.module-list li::marker { font-family: var(--font-head); font-weight: 800; color: var(--orange); }
+.module-list { list-style: none; counter-reset: module; max-width: 760px; margin: 20px 0 0; padding: 0; }
+.module-list li {
+  counter-increment: module;
+  position: relative;
+  padding: 18px 0 18px 36px;
+  font-size: 1.05rem;
+}
+.module-list li:not(:first-child) { border-top: 1px solid var(--border); }
+.module-list li::before {
+  content: counter(module) ".";
+  position: absolute;
+  left: 0;
+  top: 18px;
+  font-family: var(--font-head);
+  font-weight: 800;
+  color: var(--orange);
+}
 .module-list strong { color: var(--dark); }
 
 .contact-grid { grid-template-columns: 1fr 1fr; align-items: start; }
