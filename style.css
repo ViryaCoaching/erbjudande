@@ -666,7 +666,6 @@ ul.clients li { color: var(--dark); border-color: #f0cdb3; background: #fffdf8; 
 #hallbar-prestation .note { color: rgba(249, 237, 233, 0.65); }
 #hallbar-prestation .note a { color: var(--orange); }
 #hallbar-prestation .tier-box > p { color: #F9EDE9; }
-#hallbar-prestation .module-list li { border-top-color: rgba(249, 237, 233, 0.25); }
 #hallbar-prestation .module-list li::before { color: #fff; }
 #hallbar-prestation .module-list strong { color: #F9EDE9; }
 
@@ -688,22 +687,28 @@ ul.clients li { color: var(--dark); border-color: #f0cdb3; background: #fffdf8; 
 .quote-list li::before { content: "–"; position: absolute; left: 0; top: 20px; color: var(--orange); font-weight: 700; }
 .quote-list cite { display: block; margin-top: 6px; font-style: normal; font-weight: 700; color: #d6336c; font-size: 0.88rem; }
 
-.module-list { list-style: none; counter-reset: module; max-width: 760px; margin: 20px 0 0; padding: 0; }
+.module-list {
+  list-style: none;
+  counter-reset: module;
+  max-width: 760px;
+  margin: 20px 0 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
 .module-list li {
   counter-increment: module;
-  position: relative;
-  padding: 18px 0 18px 36px;
+  border-left: 2px solid var(--orange);
+  padding: 2px 0 2px 24px;
   font-size: 1.05rem;
 }
-.module-list li:not(:first-child) { border-top: 1px solid var(--border); }
 .module-list li::before {
   content: counter(module) ".";
-  position: absolute;
-  left: 0;
-  top: 18px;
   font-family: var(--font-head);
   font-weight: 800;
   color: var(--orange);
+  margin-right: 6px;
 }
 .module-list strong { color: var(--dark); }
 
