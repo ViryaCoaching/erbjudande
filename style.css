@@ -657,6 +657,24 @@ ul.clients li { color: var(--dark); border-color: #f0cdb3; background: #fffdf8; 
 .tier-box > p:first-child { margin-top: 0; }
 .tier-box .module-list { margin-bottom: 0; }
 
+/* Hållbar prestation – egen sektionsfärg (mörkgrön, med orange som accent) */
+#hallbar-prestation {
+  background: #1E3B34;
+  color: #F7F2EA;
+}
+#hallbar-prestation .kicker--dark { color: var(--orange); }
+#hallbar-prestation h2 { color: #F7F2EA; }
+#hallbar-prestation .section-lead { color: rgba(247, 242, 234, 0.82); }
+#hallbar-prestation .card-sub { color: #F7F2EA !important; }
+#hallbar-prestation .note { color: rgba(247, 242, 234, 0.65); }
+#hallbar-prestation .note a { color: var(--orange); }
+#hallbar-prestation .tier-box {
+  background: rgba(255, 145, 77, 0.14);
+}
+#hallbar-prestation .tier-box > p { color: #F7F2EA; }
+#hallbar-prestation .module-list li::marker { color: var(--orange); }
+#hallbar-prestation .module-list strong { color: #F7F2EA; }
+
 .about-grid { grid-template-columns: 1.2fr 0.8fr; align-items: start; }
 .quote-box {
   background: var(--beige-card);
@@ -670,9 +688,8 @@ ul.clients li { color: var(--dark); border-color: #f0cdb3; background: #fffdf8; 
   position: relative;
   color: var(--dark);
   font-size: 0.98rem;
-  background: var(--beige);
 }
-.quote-list li:not(:last-child) { margin-bottom: 4px; }
+.quote-list li:not(:first-child) { border-top: 1px solid var(--border); }
 .quote-list li::before { content: "–"; position: absolute; left: 0; top: 20px; color: var(--orange-deep); font-weight: 700; }
 .quote-list cite { display: block; margin-top: 6px; font-style: normal; font-weight: 700; color: #d6336c; font-size: 0.88rem; }
 
