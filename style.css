@@ -650,6 +650,8 @@ ul.clients li { color: var(--dark); border-color: #f0cdb3; background: #fffdf8; 
 
 .tier-box {
   margin: 28px 0;
+  border-left: 2px solid var(--orange);
+  padding-left: 24px;
 }
 .tier-box > p:first-child { margin-top: 0; }
 .tier-box .module-list { margin-bottom: 0; }
@@ -699,8 +701,6 @@ ul.clients li { color: var(--dark); border-color: #f0cdb3; background: #fffdf8; 
 }
 .module-list li {
   counter-increment: module;
-  border-left: 2px solid var(--orange);
-  padding: 2px 0 2px 24px;
   font-size: 1.05rem;
 }
 .module-list li::before {
