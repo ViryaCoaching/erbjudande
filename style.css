@@ -1,10 +1,10 @@
 :root {
   color-scheme: light;
   --orange: #ff914d;
-  --orange-deep: #b5481f;
   --beige: #f8f4e3;
   --beige-card: #fffdf8;
   --rosa: #ff6699;
+  --plum: #5a464c;
   --dark: #3a2a1f;
   --dark-bg: #2c1a12;
   --muted: #8a7766;
@@ -118,7 +118,7 @@ a { color: inherit; }
   margin: 0 0 18px;
 }
 
-.kicker--dark { color: var(--orange-deep); }
+.kicker--dark { color: var(--orange); }
 
 .hero h1 {
   font-family: var(--font-head);
@@ -329,7 +329,7 @@ h2 {
   font-size: 0.78rem;
   letter-spacing: 0.06em;
   text-transform: uppercase;
-  color: var(--orange-deep);
+  color: var(--orange);
   background: rgba(255, 145, 77, 0.16);
   border-radius: 999px;
   padding: 4px 12px;
@@ -429,12 +429,12 @@ a.logo { text-decoration: none; }
   padding-top: 18px;
   font-family: var(--font-head);
   font-weight: 700;
-  color: var(--orange-deep);
+  color: var(--orange);
   text-decoration: none;
 }
 .card-link:hover, .text-link:hover { text-decoration: underline; }
-.text-link { font-family: var(--font-head); font-weight: 700; color: var(--orange-deep); text-decoration: none; }
-.card a { color: var(--orange-deep); }
+.text-link { font-family: var(--font-head); font-weight: 700; color: var(--orange); text-decoration: none; }
+.card a { color: var(--orange); }
 
 .model {
   list-style: none;
@@ -467,7 +467,7 @@ a.logo { text-decoration: none; }
   font-family: var(--font-head);
   font-weight: 800;
   font-size: 1.5rem;
-  color: var(--orange-deep);
+  color: var(--orange);
   margin-bottom: 10px;
 }
 .model p { margin: 0; color: var(--dark); }
@@ -540,8 +540,8 @@ ul.clients li {
 
 .energy-list { max-width: 760px; padding-left: 22px; margin: 8px 0 0; }
 .energy-list li { margin-bottom: 12px; font-size: 1.08rem; padding-left: 6px; }
-.energy-list li::marker { font-family: var(--font-head); font-weight: 800; color: var(--orange-deep); }
-.note a { color: var(--orange-deep); font-weight: 700; }
+.energy-list li::marker { font-family: var(--font-head); font-weight: 800; color: var(--orange); }
+.note a { color: var(--orange); font-weight: 700; }
 
 .articles { display: flex; flex-direction: column; gap: 16px; max-width: 820px; }
 .article { background: var(--beige-card); border: 1px solid var(--border); border-radius: 18px; padding: 26px 28px; }
@@ -549,7 +549,7 @@ ul.clients li {
 .article summary::-webkit-details-marker { display: none; }
 .article summary h3 { font-family: var(--font-head); font-size: 1.2rem; margin: 0 0 6px; }
 .article summary p { margin: 0; color: var(--muted); }
-.article summary::after { content: "Läs mer ↓"; display: block; margin-top: 12px; font-family: var(--font-head); font-weight: 700; color: var(--orange-deep); }
+.article summary::after { content: "Läs mer ↓"; display: block; margin-top: 12px; font-family: var(--font-head); font-weight: 700; color: var(--orange); }
 .article[open] summary::after { content: "Stäng ↑"; }
 .article-body { margin-top: 18px; border-top: 1px solid var(--border); padding-top: 18px; }
 .article-body ul { padding-left: 20px; }
@@ -557,7 +557,7 @@ ul.clients li {
 .footer { border-top: 1px solid var(--border); padding: 56px 0 32px; }
 .footer-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 32px; }
 .footer-grid a { display: block; text-decoration: none; margin-bottom: 6px; color: var(--dark); }
-.footer-grid a:hover { color: var(--orange-deep); }
+.footer-grid a:hover { color: var(--orange); }
 .footer-grid p { margin: 0 0 8px; }
 .footer-h { font-family: var(--font-head); font-weight: 700; color: var(--dark); }
 .logo--dark { color: var(--dark); }
@@ -608,7 +608,7 @@ body { background: #fffdf8; }
 .section--card { background: var(--beige); }
 .section--dark { background: #fff1e6; color: var(--dark); }
 .section--dark .h2--light { color: var(--dark); }
-.section--dark .kicker { color: var(--orange-deep); }
+.section--dark .kicker { color: var(--orange); }
 .quote { background: #fffdf8; border-color: #f3d9c4; }
 .quote p { color: var(--dark); }
 .quote cite { color: #d6336c; }
@@ -632,7 +632,7 @@ ul.clients li { color: var(--dark); border-color: #f0cdb3; background: #fffdf8; 
 
 .dash-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 12px; }
 .dash-list li { position: relative; padding-left: 20px; color: var(--dark); }
-.dash-list li::before { content: "–"; position: absolute; left: 0; color: var(--orange-deep); font-weight: 700; }
+.dash-list li::before { content: "–"; position: absolute; left: 0; color: var(--orange); font-weight: 700; }
 
 .offer-grid { grid-template-columns: repeat(3, 1fr); gap: 40px; }
 .offer {
@@ -643,7 +643,7 @@ ul.clients li { color: var(--dark); border-color: #f0cdb3; background: #fffdf8; 
   padding: 40px 32px;
 }
 .offer:nth-child(2) { border-left-color: var(--rosa); }
-.offer:nth-child(3) { border-left-color: var(--orange-deep); }
+.offer:nth-child(3) { border-left-color: var(--plum); }
 .offer h3 { font-family: var(--font-head); font-size: 1.2rem; margin: 0 0 14px; }
 .offer p { color: var(--dark); margin: 0 0 14px; }
 .offer p.card-sub { margin: 20px 0 10px; }
@@ -657,23 +657,23 @@ ul.clients li { color: var(--dark); border-color: #f0cdb3; background: #fffdf8; 
 .tier-box > p:first-child { margin-top: 0; }
 .tier-box .module-list { margin-bottom: 0; }
 
-/* Hållbar prestation – egen sektionsfärg (mörkgrön, med orange som accent) */
+/* Hållbar prestation – egen sektionsfärg (plommon, med orange som accent) */
 #hallbar-prestation {
-  background: #1E3B34;
-  color: #F7F2EA;
+  background: var(--plum);
+  color: #F9EDE9;
 }
 #hallbar-prestation .kicker--dark { color: var(--orange); }
-#hallbar-prestation h2 { color: #F7F2EA; }
-#hallbar-prestation .section-lead { color: rgba(247, 242, 234, 0.82); }
-#hallbar-prestation .card-sub { color: #F7F2EA !important; }
-#hallbar-prestation .note { color: rgba(247, 242, 234, 0.65); }
+#hallbar-prestation h2 { color: #F9EDE9; }
+#hallbar-prestation .section-lead { color: rgba(249, 237, 233, 0.82); }
+#hallbar-prestation .card-sub { color: #F9EDE9 !important; }
+#hallbar-prestation .note { color: rgba(249, 237, 233, 0.65); }
 #hallbar-prestation .note a { color: var(--orange); }
 #hallbar-prestation .tier-box {
-  background: rgba(255, 145, 77, 0.14);
+  background: rgba(255, 145, 77, 0.16);
 }
-#hallbar-prestation .tier-box > p { color: #F7F2EA; }
+#hallbar-prestation .tier-box > p { color: #F9EDE9; }
 #hallbar-prestation .module-list li::marker { color: var(--orange); }
-#hallbar-prestation .module-list strong { color: #F7F2EA; }
+#hallbar-prestation .module-list strong { color: #F9EDE9; }
 
 .about-grid { grid-template-columns: 1.2fr 0.8fr; align-items: start; }
 .quote-box {
@@ -690,19 +690,19 @@ ul.clients li { color: var(--dark); border-color: #f0cdb3; background: #fffdf8; 
   font-size: 0.98rem;
 }
 .quote-list li:not(:first-child) { border-top: 1px solid var(--border); }
-.quote-list li::before { content: "–"; position: absolute; left: 0; top: 20px; color: var(--orange-deep); font-weight: 700; }
+.quote-list li::before { content: "–"; position: absolute; left: 0; top: 20px; color: var(--orange); font-weight: 700; }
 .quote-list cite { display: block; margin-top: 6px; font-style: normal; font-weight: 700; color: #d6336c; font-size: 0.88rem; }
 
 .module-list { max-width: 760px; padding-left: 22px; margin: 20px 0 0; }
 .module-list li { margin-bottom: 14px; font-size: 1.05rem; padding-left: 6px; }
-.module-list li::marker { font-family: var(--font-head); font-weight: 800; color: var(--orange-deep); }
+.module-list li::marker { font-family: var(--font-head); font-weight: 800; color: var(--orange); }
 .module-list strong { color: var(--dark); }
 
 .contact-grid { grid-template-columns: 1fr 1fr; align-items: start; }
 .contact-rows { display: flex; flex-direction: column; gap: 22px; }
 .contact-rows h3 { font-family: var(--font-head); margin: 0 0 4px; font-size: 1.1rem; }
 .contact-rows strong { display: block; font-family: var(--font-head); margin-bottom: 2px; }
-.contact-rows a { color: var(--orange-deep); text-decoration: none; }
+.contact-rows a { color: var(--orange); text-decoration: none; }
 .contact-rows a:hover { text-decoration: underline; }
 .contact-panel {
   background: var(--beige-card);
