@@ -740,7 +740,6 @@ ul.clients li { color: var(--dark); border-color: #f0cdb3; background: #fffdf8; 
 }
 .hero-photo { position: relative; isolation: isolate; }
 .hero-photo img { border-radius: 4px; position: relative; z-index: 1; box-shadow: none !important; }
-.hero-photo::before { content: ""; position: absolute; top: 88px; left: 22px; right: -22px; bottom: -22px; border: 2px solid var(--orange); border-radius: 4px; z-index: 0; }
 .card, .quote, .model li, .question-list li, .faq details, .article, .highlight { border-radius: 6px; }
 .photo { border-radius: 4px; box-shadow: 18px 18px 0 var(--orange); }
 .model li { background: transparent !important; border: none; border-top: 3px solid var(--orange); padding: 22px 4px 0; }
