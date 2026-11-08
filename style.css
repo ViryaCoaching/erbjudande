@@ -669,6 +669,7 @@ ul.clients li { color: var(--dark); border-color: #f0cdb3; background: #fffdf8; 
 #hallbar-prestation .note a { color: var(--orange); }
 #hallbar-prestation .tier-box > p { color: #F9EDE9; }
 #hallbar-prestation .module-list li::before { color: #fff; }
+#hallbar-prestation .module-list li.module-list__add { border-top-color: rgba(249, 237, 233, 0.25); }
 #hallbar-prestation .module-list strong { color: #F9EDE9; }
 
 #om { background: var(--beige-card); }
@@ -706,6 +707,13 @@ ul.clients li { color: var(--dark); border-color: #f0cdb3; background: #fffdf8; 
   color: var(--orange);
   margin-right: 6px;
 }
+.module-list li.module-list__add {
+  counter-increment: none;
+  margin-top: 4px;
+  padding-top: 18px;
+  border-top: 1px solid var(--border);
+}
+.module-list li.module-list__add::before { content: "+"; }
 .module-list strong { color: var(--dark); }
 
 .contact-grid { grid-template-columns: 1fr 1fr; align-items: start; }
