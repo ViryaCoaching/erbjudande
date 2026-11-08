@@ -671,22 +671,18 @@ ul.clients li { color: var(--dark); border-color: #f0cdb3; background: #fffdf8; 
 #hallbar-prestation .module-list li::before { color: #fff; }
 #hallbar-prestation .module-list strong { color: #F9EDE9; }
 
+#om { background: var(--beige-card); }
+
 .about-grid { grid-template-columns: 1.2fr 0.8fr; align-items: start; }
 .quote-box {
-  background: var(--beige-card);
-  border-radius: 4px;
+  background: var(--beige);
+  border-left: 3px solid var(--orange);
   padding: 40px;
 }
 .quote-box h3 { font-family: var(--font-head); margin: 0 0 18px; font-size: 1.05rem; }
-.quote-list { list-style: none; margin: 0; padding: 0; }
-.quote-list li {
-  padding: 20px 0 20px 20px;
-  position: relative;
-  color: var(--dark);
-  font-size: 0.98rem;
-}
-.quote-list li:not(:first-child) { border-top: 1px solid var(--border); }
-.quote-list li::before { content: "–"; position: absolute; left: 0; top: 20px; color: var(--orange); font-weight: 700; }
+.quote-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 20px; }
+.quote-list li { color: var(--dark); font-size: 0.98rem; }
+.quote-list li::before { content: "– "; color: var(--orange); font-weight: 700; }
 .quote-list cite { display: block; margin-top: 6px; font-style: normal; font-weight: 700; color: #d6336c; font-size: 0.88rem; }
 
 .module-list {
