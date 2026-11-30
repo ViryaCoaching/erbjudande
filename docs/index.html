@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Virya Coaching – Hållbar prestation börjar i nervsystemet</title>
+  <meta name="description" content="Funda Denizhan hjälper individer, ledare och team till ökat välbefinnande, bättre prestationer och ny energi – genom coaching, föreläsningar och yoga." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Lato:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    /* ===== Steg 2: läsbarhet (samma typografi som coachingsidan) ===== */
+    :root { --muted: #6F5D50; } /* mörkare grå – 6,2:1 mot vitt */
+
+    /* Kontaktuppgifter: mörk text med orange understrykning */
+    .contact-rows a {
+      color: var(--dark);
+      text-decoration: underline;
+      text-decoration-color: var(--orange);
+      text-decoration-thickness: 2px;
+      text-underline-offset: 5px;
+    }
+    .contact-rows a:hover { color: var(--orange); text-decoration: underline; }
+
+    /* Typografi */
+    body { font-size: 17px; line-height: 1.7; }
+    h1, h2 { letter-spacing: -0.02em; }
+    .hero h1 { letter-spacing: -0.025em; }
+    h2 { font-size: 2.15rem; line-height: 1.2; }
+    .section-lead { font-size: 1.12rem; }
+    .kicker { font-size: 0.85rem; letter-spacing: 0.12em; }
+    h1, h2, h3, .lead { text-wrap: balance; }
+    @media (max-width: 960px) {
+      body { font-size: 16.5px; }
+      h2 { font-size: 1.75rem; }
+    }
+    .offer-link { display: inline-block; margin-top: 22px; }
+    .offer p, .dash-list li { text-wrap: pretty; }
+    /* Steg 5: Hållbar prestation i två spalter */
+    .hp-title { max-width: 760px; }
+    .hp-grid { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 64px; align-items: start; margin-top: 8px; }
+    .hp-side { border-left: 2px solid var(--orange); padding-left: 32px; }
+    .hp-side .card-sub { margin: 0 0 14px; }
+    .hp-side .note { margin-top: 28px; }
+    @media (max-width: 960px) {
+      .hp-grid { grid-template-columns: 1fr; gap: 40px; }
+    }
+    /* Sidfot i plommon (samma på startsida och landningssidor) */
+    html body footer.footer.footer { background: var(--plum); border-top: none; }
+    html body footer.footer.footer p { color: #F9EDE9 !important; }
+    html body footer.footer.footer p + p { color: rgba(249, 237, 233, 0.75) !important; }
+  </style>
+</head>
+<body>
+  <header class="hero hero--split hero--home">
+    <div class="blob blob--orange" aria-hidden="true"></div>
+    <div class="blob blob--rosa" aria-hidden="true"></div>
+    <nav class="wrap nav">
+      <a class="logo" href="#">Virya <span>Coaching</span></a>
+      <div class="nav-links">
+        <a href="#om">Om</a>
+        <a href="#tjanster">Tjänster</a>
+        <a href="#hallbar-prestation">Hållbar prestation</a>
+        <a href="#kontakt">Kontakt</a>
+      </div>
+    </nav>
+    <div class="wrap hero-grid">
+      <div class="hero-inner">
+        <h1>Hållbar prestation börjar i <span style="color: var(--orange);">nervsystemet</span></h1>
+        <p class="lead">Jag hjälper individer, ledare och team till ökat välbefinnande, bättre prestationer och ny energi.</p>
+        <div class="hero-actions">
+        <a class="btn btn--primary" href="#kontakt">Boka ett samtal</a>
+        <a class="btn btn--ghost" href="#tjanster">Se vad jag erbjuder</a>
+        </div>
+      </div>
+      <div class="hero-photo"><img src="img/funda-klanning.jpg" alt="Funda Denizhan"></div>
+    </div>
+  </header>
+
+
+  <main>
+    <section id="om" class="section">
+      <div class="wrap">
+        <div class="grid about-grid">
+          <div>
+            <p class="kicker kicker--dark">Om mig</p>
+            <h2>Ledare, coach och yogalärare</h2>
+            <p class="section-lead">I över 20 år har jag lett människor och verksamheter inom IT- och konsultbranschen, bland annat som vd, konsultchef och Head of People &amp; Culture på Valtech, MUM Experience och inUse. Jag har arbetat nära affären, ledarskapet och medarbetarna som får vardagen att fungera.</p>
+            <p>Under de åren har jag sett hur nära sambandet är mellan hur vi mår och vad en verksamhet åstadkommer. De flesta av oss vet hur det känns när ett team har energi: idéerna kommer lättare, samarbetet flyter och vi orkar mer. Vi vet också hur det känns när den energin sakta sipprar ut.</p>
+            <p>Det är i den skillnaden jag vill bidra. Jag hjälper människor, ledare och organisationer att bli mer medvetna om vad som påverkar energi, fokus och arbetsglädje – och att omsätta den förståelsen i vardagen. Hälsa konkurrerar inte med resultat. Den är en förutsättning för att resultat ska hålla över tid.</p>
+            <p>Jag har en magisterexamen i kognitionsvetenskap och är utbildad ICF-coach och yogalärare. Den kombinationen förenar kunskap om hjärnan, kroppen och nervsystemet med praktisk erfarenhet av arbetsliv, ledarskap och organisationsutveckling. Det är grunden för mitt arbete med coaching, utbildningar i hållbar prestation och yoga för företag.</p>
+          </div>
+          <div class="quote-box">
+            <h3>Sagt om mig</h3>
+            <ul class="quote-list">
+              <li>”Med hjälp av sitt utforskande, orädda och nyfikna sätt hjälper hon dig att hitta din väg framåt genom nya perspektiv och utmaningar.”</li>
+              <li>”Du lyssnar, du frågar, du utmanar när jag har sidor att förbättra, du vägleder när jag känner mig vilsen och du uppmuntrar när jag gjort bra saker. Jag känner ett väldigt stort förtroende för dig.”</li>
+              <li>”Det bästa du gav mig var din tro på mig och att du såg något som jag inte själv såg och kunde putta mig i rätt riktning.”</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="tjanster" class="section section--card">
+      <div class="wrap">
+        <p class="kicker kicker--dark">Vad jag erbjuder</p>
+        <h2>Så stärker jag människor, team och organisationer</h2>
+        <div class="grid offer-grid">
+          <div class="offer">
+            <h3>Coaching</h3>
+            <p>I coachingen hjälper jag dig att upptäcka tankar, känslor och beteenden som håller dig tillbaka. Jag arbetar med både huvud och kropp, så att nya insikter blir till förändring som håller.</p>
+            <p class="card-sub">Det här kan vi fokusera på:</p>
+            <ul class="dash-list">
+              <li>Mer energi och glädje i vardagen</li>
+              <li>Att bryta mönster du fastnat i</li>
+              <li>Stöd i en utmanande situation på jobbet eller i livet</li>
+            </ul>
+            <a class="text-link offer-link" href="coaching.html">Läs mer om coaching →</a><br>
+            <a class="text-link offer-link" href="chefscoaching.html" style="margin-top: 10px;">Läs mer om chefscoaching →</a>
+          </div>
+          <div class="offer">
+            <h3>Föreläsningar &amp; Utbildning</h3>
+            <p>Jag håller skräddarsydda föreläsningar och praktiska kurser för team, konferenser och hela organisationer. Mina insatser är alltid interaktiva och varvar teori, upplevelser och reflektion. Deltagarna får med sig verktyg som går att använda direkt i vardagen.</p>
+            <p class="card-sub">Exempel på teman:</p>
+            <ul class="dash-list">
+              <li>Hållbar prestation</li>
+              <li>AI och hjärnan</li>
+              <li>Relationer och social hälsa på jobbet</li>
+              <li>Metoder för att hamna i flow</li>
+            </ul>
+          </div>
+          <div class="offer">
+            <h3>Yoga &amp; Teamövningar</h3>
+            <p>Ge teamet regelbunden återhämtning och hjärnvila, på plats eller online i 45–60 minuter, med yoga och lugnande andningstekniker. Eller prova acroyoga, en lekfull workshop där ni övar tillit och samarbete tillsammans.</p>
+            <p class="card-sub">Det här får teamet med sig:</p>
+            <ul class="dash-list">
+              <li>Återhämtning och hjärnvila</li>
+              <li>Lugnande andningstekniker</li>
+              <li>Stärkt tillit och teamkänsla</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="banner-placeholder"><img src="img/funda-mote-ljusare.jpg" alt="Funda Denizhan föreläser för ett team" style="width:100%; height:100%; object-fit:cover; object-position: center 30%;"></div>
+
+    <section id="hallbar-prestation" class="section">
+      <div class="wrap">
+        <p class="kicker kicker--dark">Ett program för stresshantering för team</p>
+        <h2 class="hp-title">Hållbar prestation – stresshantering för team i AI:ns tid</h2>
+        <div class="hp-grid">
+          <div>
+            <p class="section-lead">Möten, mejl, notiser och AI-verktyg som hela tiden skapar mer att göra. Hjärnan hinner inte varva ner, och fokus, tålamod och energi tar slut.</p>
+            <p class="section-lead">Hållbar prestation är ett interaktivt program för team och chefer i tjänstesektorn. Det bygger på forskning om stress och återhämtning, kognitiv ergonomi och mental träning, och ger konkreta verktyg för lugn och fokus – en vana i taget.</p>
+            <div class="hero-actions" style="margin-top: 32px;">
+              <a class="btn btn--primary" href="#kontakt">Boka ett samtal</a>
+            </div>
+          </div>
+          <div class="hp-side">
+            <p class="card-sub">Det här får ni</p>
+            <ul class="dash-list">
+              <li>Förståelse för hur stress påverkar hjärnan och kroppen</li>
+              <li>Verktyg för återhämtning mitt i arbetsdagen</li>
+              <li>Gemensamma spelregler i teamet för tempo, nåbarhet och AI</li>
+              <li>En 90-dagarsplan för chefer</li>
+              <li>Mätbar effekt med uppföljning efter tre månader</li>
+            </ul>
+            <p class="note"><strong>Format:</strong> 4 träffar à 60–90 min, eller samlat under en heldag. Ledarmodul på cirka 3 timmar ingår som tillval.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="kontakt" class="section section--card">
+      <div class="wrap">
+        <p class="kicker kicker--dark">Kontakt</p>
+        <div class="grid contact-grid">
+          <div class="contact-rows">
+            <h2>Välkommen att höra av dig om du vill:</h2>
+            <ul class="dash-list">
+              <li>Boka individuella coachingsamtal (för dig själv eller medarbetare)</li>
+              <li>Få en offert på föreläsning eller Hållbar prestation</li>
+              <li>Boka teamyoga eller en skräddarsydd workshop</li>
+              <li>Ställa en förutsättningslös fråga</li>
+            </ul>
+          </div>
+          <div class="contact-panel">
+            <h3>Så når du mig</h3>
+            <p>Hör av dig via e-post eller LinkedIn så återkopplar jag normalt inom 24 timmar på vardagar!</p>
+            <div class="contact-rows">
+              <div>
+                <strong>E-post</strong>
+                <a href="mailto:viryacoachingfunda@gmail.com?subject=Kostnadsfritt%20samtal">viryacoachingfunda@gmail.com</a>
+              </div>
+              <div>
+                <strong>LinkedIn</strong>
+                <a href="https://www.linkedin.com/in/fundadenizhan/">linkedin.com/in/fundadenizhan</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer footer--simple">
+    <div class="wrap">
+      <p>© Virya Coaching AB</p>
+      <p style="margin-top: 6px; color: var(--muted); font-size: 0.9rem;">Hållbar energi för ledarskap och liv.</p>
+    </div>
+  </footer>
+
+</body>
+</html>

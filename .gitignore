@@ -2,11 +2,11 @@
 
 # Interna dokument - ska inte publiceras i det publika repot
 CLAUDE.md
-kundbrief.txt
-*.pptx
-*.docx
 ~$*
 .claude/
-Stresshantering/
-"Chefscoaching (2).pdf"
 *.jpeg
+!docs/img/*.jpeg
+kontext/
+data/
+output/
+arkiv/

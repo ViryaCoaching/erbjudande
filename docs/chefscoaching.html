@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chefscoaching i Stockholm och online | Virya Coaching</title>
+  <meta name="description" content="Chefscoaching för dig som vill leda med energi och lugn. ICF-coach med 20 års erfarenhet av ledarroller – online eller på plats i Stockholm. Boka ett kostnadsfritt samtal.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    /* ===== Webbplatsens grafiska profil (samma som startsidan och coachingsidan) ===== */
+    :root {
+      color-scheme: light;
+      --orange: #ff914d;
+      --beige: #f8f4e3;
+      --white: #fffdf8;
+      --rosa: #ff6699;
+      --plum: #5a464c;
+      --plum-deep: #4a383e;
+      --on-plum: #F9EDE9;
+      --dark: #3a2a1f;
+      --muted: #6F5D50;
+      --border: #ece3d3;
+      --font-head: "Montserrat", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      --font-body: "Lato", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      --line: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 190' preserveAspectRatio='none'%3E%3Cpath d='M-20 150 C 180 60 300 190 470 120 C 600 66 610 20 560 30 C 510 42 540 120 640 128 C 800 140 900 40 1080 70 C 1240 96 1320 160 1460 90' fill='none' stroke='%23FF914D' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E");
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--white);
+      color: var(--dark);
+      font-family: var(--font-body);
+      font-size: 17px;
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; }
+    img { max-width: 100%; }
+    .wrap { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+    .section { padding: 88px 0; }
+    h1, h2, h3 { font-family: var(--font-head); text-wrap: balance; }
+    h2 { font-weight: 700; font-size: 2.15rem; line-height: 1.2; letter-spacing: -0.02em; margin: 0 0 28px; max-width: 680px; }
+    .kicker {
+      font-family: var(--font-head); text-transform: uppercase; letter-spacing: 0.12em;
+      font-size: 0.85rem; font-weight: 700; color: var(--orange); margin: 0 0 18px;
+    }
+    .section-lead { font-size: 1.12rem; max-width: 680px; margin: 0 0 20px; }
+    .punch { font-family: var(--font-head); font-weight: 700; font-size: 1.2rem; letter-spacing: -0.02em; margin: 28px 0 0; }
+    .note { color: var(--muted); max-width: 680px; margin: 48px 0 0; }
+    .placeholder-text { background: rgba(255, 145, 77, 0.18); padding: 0 6px; border-radius: 3px; }
+
+    /* Knappar */
+    .actions { display: flex; gap: 16px; flex-wrap: wrap; }
+    .btn {
+      display: inline-block; text-decoration: none; font-family: var(--font-head); font-weight: 700;
+      font-size: 0.98rem; padding: 14px 28px; border-radius: 999px;
+      transition: transform .15s ease, background .15s ease, border-color .15s ease;
+    }
+    .btn--primary { background: var(--orange); color: #2c1a12; }
+    .btn--primary:hover { background: #ffa568; transform: translateY(-1px); }
+    .btn--ghost { color: var(--on-plum); border: 1px solid rgba(249, 237, 233, 0.4); }
+    .btn--ghost:hover { border-color: rgba(249, 237, 233, 0.85); transform: translateY(-1px); }
+    .btn--large { padding: 17px 36px; font-size: 1.05rem; }
+
+    /* ===== Topp – plommon: det som skiljer chefssidan från coachingsidan ===== */
+    .hero {
+      position: relative; overflow: hidden;
+      background: var(--plum); color: var(--on-plum);
+      padding-bottom: 170px;
+    }
+    .hero::after {
+      content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 190px; pointer-events: none;
+      background: var(--line) no-repeat center bottom / 100% 100%;
+    }
+    .nav { padding-top: 28px; }
+    .logo { font-family: var(--font-head); font-weight: 700; font-size: 1.25rem; text-decoration: none; color: var(--on-plum); }
+    .logo span { color: var(--orange); font-weight: 600; }
+    .hero-grid { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 64px; align-items: center; padding-top: 80px; }
+    .hero h1 { font-weight: 800; font-size: 4.2rem; line-height: 1.05; letter-spacing: -0.035em; margin: 0 0 20px; }
+    .hero-sub { font-family: var(--font-head); font-weight: 700; font-size: 1.7rem; line-height: 1.3; letter-spacing: -0.02em; margin: 0 0 24px; }
+    .hero .lead { font-size: 1.12rem; color: rgba(249, 237, 233, 0.85); margin: 0 0 36px; max-width: 540px; }
+    .hero .lead strong { color: var(--on-plum); }
+    .hero-note { margin: 16px 0 0; font-size: 0.95rem; color: rgba(249, 237, 233, 0.7); }
+    .hero-photo img {
+      display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: cover; object-position: 40% center; border-radius: 4px;
+    }
+
+    /* ===== Känner du igen dig? ===== */
+    .two-col { display: grid; grid-template-columns: 0.8fr 1.2fr; gap: 64px; align-items: start; }
+    .two-col h2 { margin-bottom: 0; }
+    .question-lines { list-style: none; margin: 0; padding: 0; }
+    .question-lines li {
+      font-family: var(--font-head); font-weight: 600; font-size: 1.25rem; letter-spacing: -0.01em;
+      padding: 16px 0; border-bottom: 1px solid #e3d6c0;
+    }
+    .question-lines li:first-child { padding-top: 4px; }
+
+    /* ===== Citat ===== */
+    .quote { margin: 0; border-left: 2px solid var(--orange); padding: 2px 0 2px 26px; }
+    .quote p { font-style: italic; margin: 0 0 10px; }
+    .quote cite { display: block; font-style: normal; font-weight: 700; font-size: 0.92rem; }
+    .quote-band { padding: 8px 0 0; }
+    .quote-band .quote { max-width: 820px; }
+    .quote-band .quote p { font-size: 1.3rem; line-height: 1.6; }
+    .quote-band .quote cite { color: var(--orange); }
+
+    /* ===== Tre områden ===== */
+    .model { list-style: none; margin: 40px 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; }
+    .model li { border-left: 3px solid var(--orange); padding: 4px 0 4px 28px; }
+    .model-word { display: block; font-family: var(--font-head); font-weight: 800; font-size: 1.4rem; letter-spacing: -0.02em; color: var(--orange); margin-bottom: 10px; line-height: 1.25; }
+    .model p { margin: 0; }
+    .model-outcome { margin-top: 14px !important; font-style: italic; color: var(--muted); }
+
+    /* ===== Om Funda ===== */
+    .about { background: var(--beige); }
+    .about-split { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 64px; align-items: start; }
+    .pillars { list-style: none; margin: 32px 0 0; padding: 0; display: flex; flex-direction: column; gap: 18px; max-width: 640px; }
+    .pillars li { border-left: 3px solid var(--orange); padding: 2px 0 2px 22px; }
+    .pillars strong { display: block; font-family: var(--font-head); }
+    .about-photo { max-width: 420px; justify-self: end; width: 100%; }
+    .about-photo img { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: top; border-radius: 4px; }
+    .text-link { font-family: var(--font-head); font-weight: 700; color: var(--orange); text-decoration: none; display: inline-block; margin-top: 24px; }
+    .text-link:hover { text-decoration: underline; }
+    .clients { margin-top: 64px; padding-top: 32px; border-top: 1px solid #e3d6c0; }
+    .clients-label { margin: 0 0 16px; color: var(--muted); font-size: 0.9rem; }
+    .logo-row { display: flex; flex-wrap: wrap; align-items: center; gap: 20px 48px; }
+    .logo-row .placeholder-text { font-size: 0.95rem; }
+
+    /* ===== Upplägg ===== */
+    .offer-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; margin-top: 40px; }
+    .offer { background: var(--beige); border-left: 3px solid var(--orange); padding: 36px 32px; }
+    .offer:nth-child(2) { border-left-color: var(--plum); }
+    .offer-tag {
+      display: inline-block; font-family: var(--font-head); font-weight: 700; font-size: 0.78rem;
+      letter-spacing: 0.06em; text-transform: uppercase; color: #b5481f;
+      background: rgba(255, 145, 77, 0.16); border-radius: 999px; padding: 4px 12px; margin-bottom: 14px;
+    }
+    .offer h3 { font-size: 1.5rem; letter-spacing: -0.02em; margin: 0 0 6px; }
+    .offer .for { font-weight: 700; margin: 0 0 14px; }
+    .offer p { margin: 0 0 14px; }
+    .offer .includes { margin: 0; color: var(--muted); font-size: 0.98rem; }
+    .flow { list-style: none; counter-reset: step; margin: 56px 0 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 28px; }
+    .flow li { counter-increment: step; }
+    .flow li::before {
+      content: counter(step); display: block; font-family: var(--font-head); font-weight: 800;
+      font-size: 2.2rem; line-height: 1; color: var(--orange); margin-bottom: 10px;
+    }
+    .flow h3 { font-size: 1.05rem; margin: 0 0 6px; }
+    .flow p { margin: 0; color: var(--muted); font-size: 0.98rem; }
+    .price-box { margin-top: 48px; border-left: 2px solid var(--orange); padding: 4px 0 4px 28px; max-width: 760px; }
+    .price-box p { margin: 0 0 8px; }
+    .price-box p:last-child { margin: 0; color: var(--muted); }
+
+    /* ===== Kundröster – plommon, som på coachingsidan ===== */
+    #klienter { background: var(--plum); color: var(--on-plum); }
+    #klienter h2 { color: var(--on-plum); }
+    .quotes { display: flex; flex-direction: column; gap: 36px; max-width: 820px; margin-top: 8px; }
+    #klienter .quote p { font-size: 1.05rem; color: rgba(249, 237, 233, 0.88); }
+    #klienter .quote cite { color: var(--on-plum); }
+
+    /* ===== Avslutning ===== */
+    .closing { background: var(--beige); text-align: center; padding: 104px 0 88px; }
+    .closing h2 { font-size: 2.6rem; margin: 0 auto 24px; }
+    .closing__text { max-width: 600px; margin: 0 auto 12px; font-size: 1.12rem; }
+    .closing .actions { justify-content: center; margin-top: 36px; }
+    .closing .hero-note { color: var(--muted); }
+
+    /* ===== Sidfot ===== */
+    .footer { background: var(--plum); padding: 40px 0; text-align: center; }
+    .footer p { margin: 0; color: var(--on-plum); }
+    .footer .footer-company { font-weight: 700; }
+    .footer .footer-product { margin-top: 4px; color: rgba(249, 237, 233, 0.75); }
+
+    /* Mjuk intoning */
+    @media (prefers-reduced-motion: no-preference) {
+      .js .reveal { opacity: 0; transform: translateY(24px); transition: opacity .8s ease, transform .8s ease; }
+      .js .reveal.is-visible { opacity: 1; transform: none; }
+    }
+
+    @media (max-width: 960px) {
+      body { font-size: 16.5px; }
+      h2 { font-size: 1.75rem; }
+      .section { padding: 64px 0; }
+      .hero { padding-bottom: 130px; }
+      .hero::after { height: 120px; }
+      .hero-grid { grid-template-columns: 1fr; gap: 48px; padding-top: 48px; }
+      .hero h1 { font-size: 2.9rem; }
+      .hero-sub { font-size: 1.35rem; }
+      .hero-photo { max-width: 520px; }
+      .two-col, .about-split, .offer-grid { grid-template-columns: 1fr; gap: 32px; }
+      .model { grid-template-columns: 1fr; gap: 32px; }
+      .flow { grid-template-columns: 1fr 1fr; }
+      .about-photo { justify-self: start; max-width: 360px; }
+      .closing h2 { font-size: 2rem; }
+      .closing { padding: 72px 0 64px; }
+      .question-lines li { font-size: 1.1rem; }
+    }
+    @media (max-width: 520px) {
+      .flow { grid-template-columns: 1fr; }
+      .offer { padding: 28px 22px; }
+    }
+    /* ===== Centrerad topp, som på coachingsidan ===== */
+    .hero { text-align: center; }
+    .hero .nav { text-align: left; }
+    .hero .hero-inner { max-width: 820px; margin: 0 auto; padding-top: 88px; }
+    .hero .lead { margin: 0 auto 36px; max-width: 600px; }
+    .hero .actions { justify-content: center; }
+    .banner { padding-top: 72px; }
+    .banner img { display: block; width: 100%; aspect-ratio: 16 / 7; object-fit: cover; object-position: 40% 35%; border-radius: 4px; }
+    .crosslink { margin: 40px 0 0; font-size: 0.95rem; color: var(--muted); }
+    .crosslink a { font-family: var(--font-head); font-weight: 700; color: var(--orange); text-decoration: none; }
+    .crosslink a:hover { text-decoration: underline; }
+    @media (max-width: 960px) {
+      .hero .hero-inner { padding-top: 56px; }
+      .banner { padding-top: 48px; }
+      .banner img { aspect-ratio: 3 / 2; }
+    }
+  </style>
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+
+  <!-- ===== Topp ===== -->
+  <header class="hero">
+    <nav class="wrap nav">
+      <a class="logo" href="index.html">Virya <span>Coaching</span></a>
+    </nav>
+    <div class="wrap hero-inner">
+      <p class="kicker">För chefer och ledare</p>
+      <h1>Chefscoaching</h1>
+      <p class="hero-sub">Led med energi och lugn</p>
+      <p class="lead">Att vara chef är ofta inspirerande, men också ensamt och bitvis slitigt. Du förväntas ha koll på allt, leverera resultat och samtidigt finnas där för dina medarbetare. <strong>Men vem finns där för dig?</strong></p>
+      <div class="actions">
+        <a class="btn btn--primary" href="mailto:viryacoachingfunda@gmail.com?subject=Chefscoaching%20%E2%80%93%20kostnadsfritt%20samtal">Boka ett kostnadsfritt samtal</a>
+      </div>
+      <p class="hero-note">Online eller på plats i Stockholm</p>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===== Bild under toppen ===== -->
+    <div class="banner">
+      <div class="wrap">
+        <img src="img/funda-chefscoaching-topp.jpg" alt="Funda i samtal med en kollega på kontoret">
+      </div>
+    </div>
+
+    <!-- ===== Känner du igen dig? ===== -->
+    <section id="kanner-du-igen-dig" class="section">
+      <div class="wrap two-col">
+        <div>
+          <h2>Frågor du kanske bär på</h2>
+        </div>
+        <div>
+          <ul class="question-lines">
+            <li>Hur leder jag när trycket är som högst?</li>
+            <li>Hur tar jag det svåra samtalet?</li>
+            <li>Hur skapar jag mer engagemang i mitt team?</li>
+            <li>Hur vill jag egentligen leda – och från vilken plats?</li>
+          </ul>
+          <p class="punch">Här får du ett rum där du kan tänka högt, utan filter.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Citat: Magnus ===== -->
+    <div class="quote-band">
+      <div class="wrap">
+        <blockquote class="quote">
+          <p>”Under våra sessioner lärde jag mig otroligt mycket om mig själv och hur jag kan utvecklas för att bli en bättre ledare. Funda lyssnar in, utmanar och sitter på ett stort kapital av empati.”</p>
+          <cite>– Magnus Malmstedt, chefscoaching</cite>
+        </blockquote>
+      </div>
+    </div>
+
+    <!-- ===== Det här arbetar vi med ===== -->
+    <section id="sa-arbetar-vi" class="section">
+      <div class="wrap">
+        <p class="kicker">Din personliga tränare på jobbet</p>
+        <h2>Tre områden för ett vassare ledarskap</h2>
+        <p class="section-lead">Ett oberoende rum för att pröva idéer, utmana dina egna sanningar och växa. Coachingen är målstyrd och utgår från din verklighet. Du får praktiska verktyg att använda direkt, och enkla övningar för kroppen så att du kan leda med lugn även under press.</p>
+        <ul class="model">
+          <li>
+            <span class="model-word">Ditt inre fundament</span>
+            <p>Ledarskap börjar i kontakt med dig själv. Vi tydliggör dina värderingar och hur du vill leda och uppfattas. Med andning och närvaro lugnar du nervsystemet och behåller skärpan när det stormar.</p>
+            <p class="model-outcome">Du har energi kvar även när arbetsdagen är slut.</p>
+          </li>
+          <li>
+            <span class="model-word">Strategisk sparring</span>
+            <p>Vad vill du utveckla, och vad känns svårt i dag? Vi utforskar dina styrkor och hittar det som stjäl din energi, så att ditt ledarskap blir naturligt i stället för forcerat.</p>
+            <p class="model-outcome">Du sätter riktning, håller fokus och vet hur du använder dina styrkor.</p>
+          </li>
+          <li>
+            <span class="model-word">Få andra att växa</span>
+            <p>Vi arbetar med vardagens dynamik, från svåra samtal till konsten att inspirera. Målet är ett team som tar ansvar och levererar för att de vill, inte för att de måste.</p>
+            <p class="model-outcome">Du vågar visa sårbarhet och skapar äkta engagemang.</p>
+          </li>
+        </ul>
+        <p class="note">Det här är inget flum. Vi jobbar med dina verkliga utmaningar och testar nya vägar direkt i din arbetsdag.</p>
+      </div>
+    </section>
+
+    <!-- ===== Om Funda ===== -->
+    <section id="om-funda" class="section about">
+      <div class="wrap">
+        <div class="about-split">
+          <div>
+            <p class="kicker">Varför jobba med mig?</p>
+            <h2>Jag vet hur det är att sitta i din stol</h2>
+            <p class="section-lead">Efter 20 år i olika ledarroller har jag varit med om det mesta: budgetar som ska hållas, team som ska motiveras och beslut som skaver även efter arbetsdagens slut.</p>
+            <p class="section-lead">De skarpaste besluten fattas när du har tillgång till hela din kapacitet, inte bara din stressrespons. Därför kombinerar jag affärsfokus med praktisk träning i vardagen.</p>
+            <ul class="pillars">
+              <li><strong>Erfarenhet</strong>20 år som ledare. Jag delar med mig av det jag lärt mig och kombinerar det med beprövade metoder.</li>
+              <li><strong>Kvalitet</strong>Som ICF-coach arbetar jag professionellt och lägger lika stor vikt vid framsteg som vid reflektion.</li>
+              <li><strong>Helhet</strong>Som yogalärare med fokus på nervsystemet ger jag dig verktyg för energi och återhämtning, något som vanligt ledarstöd ofta missar.</li>
+            </ul>
+            <a class="text-link" href="https://www.linkedin.com/in/fundadenizhan/">Funda på LinkedIn →</a>
+          </div>
+          <div class="about-photo">
+            <img src="img/funda-denizhan-staende-webb.jpg" alt="Funda Denizhan, ledarcoach och yogalärare">
+          </div>
+        </div>
+        <div class="clients">
+          <p class="clients-label">Uppdragsgivare i urval</p>
+          <div class="logo-row">
+            <span class="placeholder-text">[Logotyper för uppdragsgivare]</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Upplägg ===== -->
+    <section id="upplagg" class="section">
+      <div class="wrap">
+        <p class="kicker">Så kan vi jobba ihop</p>
+        <h2>Två upplägg, utifrån var du står i dag</h2>
+        <p class="section-lead">Vi samarbetar i 3–9 månader och utgår helt från din vardag, dina ambitioner och vad du behöver just nu.</p>
+        <div class="offer-grid">
+          <article class="offer">
+            <span class="offer-tag">3–6 månader</span>
+            <h3>Fokus</h3>
+            <p class="for">För dig som vill vässa ditt personliga ledarskap.</p>
+            <p>Vi stärker din roll och din förmåga att leda. Du får en tydligare bild av din ledarstil, konkreta mål och en struktur som fungerar i vardagen.</p>
+            <p class="includes"><strong>Innehåll:</strong> 6 coachsamtal, kartläggning av dina värderingar och verktyg för mental skärpa, återhämtning och stresshantering.</p>
+          </article>
+          <article class="offer">
+            <span class="offer-tag">6–9 månader</span>
+            <h3>Förflyttning</h3>
+            <p class="for">För dig som vill skapa en verklig förflyttning för både dig själv och ditt team.</p>
+            <p>Jag finns med som ett aktivt stöd vid strategiska beslut och utmaningar längs vägen, från svåra samtal till konsten att inspirera.</p>
+            <p class="includes"><strong>Innehåll:</strong> 12 coachsamtal, extra stöd vid särskilda händelser som beslut och förändringar, och fokus på långsiktig effekt på kulturen.</p>
+          </article>
+        </div>
+
+        <ol class="flow">
+          <li><h3>Uppstart och målbild</h3><p>Vi ringar in var du står och sätter en konkret plan för vad du vill ha uppnått.</p></li>
+          <li><h3>Coachning i vardagen</h3><p>Regelbundna träffar där vi löser dina faktiska utmaningar och bygger nya vanor.</p></li>
+          <li><h3>Avstämning halvvägs</h3><p>Är vi på rätt kurs? Vi justerar så att du får ut mesta möjliga av resten av tiden.</p></li>
+          <li><h3>Resultat och vägen framåt</h3><p>Vi summerar framstegen och ser till att de nya vanorna håller även efteråt.</p></li>
+        </ol>
+
+        <div class="price-box">
+          <p><strong>Pris:</strong> <span class="placeholder-text">[X kr för Fokus / X kr för Förflyttning]</span></p>
+          <p>Sessionerna hålls online eller på plats i Stockholm. Coachingen kan ofta bekostas av arbetsgivaren som kompetensutveckling.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Kundröster ===== -->
+    <section id="klienter" class="section">
+      <div class="wrap">
+        <p class="kicker">Kundröster</p>
+        <h2>Vad de jag har jobbat med säger</h2>
+        <div class="quotes">
+          <blockquote class="quote">
+            <p>”Det bästa du gav mig var din tro på mig, och att du såg något som jag inte själv såg och kunde putta mig i rätt riktning. Det kommer alltid finnas kvar hos mig.”</p>
+            <cite>– Jens Wedin, Seventy One Consulting</cite>
+          </blockquote>
+          <blockquote class="quote">
+            <p>”Du lyssnar, du frågar, du utmanar när jag har sidor att förbättra, du vägleder när jag känner mig vilsen och du uppmuntrar när jag gjort bra saker. Jag känner ett väldigt stort förtroende för dig.”</p>
+            <cite>– Nic, 31 år</cite>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Avslutning ===== -->
+    <section id="boka" class="section closing">
+      <div class="wrap">
+        <h2>Redo att leda med energi och lugn?</h2>
+        <p class="closing__text">Tänk dig att du om ett halvår leder från lugn i stället för stress, tar de svåra samtalen med trygghet och har ett team som levererar för att de vill.</p>
+        <p class="closing__text">Det börjar med ett kostnadsfritt samtal, helt utan förpliktelser.</p>
+        <div class="actions">
+          <a class="btn btn--primary btn--large" href="mailto:viryacoachingfunda@gmail.com?subject=Chefscoaching%20%E2%80%93%20kostnadsfritt%20samtal">Boka ditt kostnadsfria samtal</a>
+        </div>
+        <p class="hero-note">Eller ring 079-356 10 40. Jag svarar oftast inom 24 timmar på vardagar.</p>
+        <p class="crosslink">Söker du coaching för livet i stort? <a href="coaching.html">Läs om coaching →</a></p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <p class="footer-company">Virya Coaching AB</p>
+      <p class="footer-product">Chefscoaching</p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var els = document.querySelectorAll('main section > .wrap, .quote-band .wrap');
+      if (!('IntersectionObserver' in window)) return;
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+          if (e.isIntersecting) { e.target.classList.add('is-visible'); io.unobserve(e.target); }
+        });
+      }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+      els.forEach(function (el) { el.classList.add('reveal'); io.observe(el); });
+    })();
+  </script>
+</body>
+</html>
