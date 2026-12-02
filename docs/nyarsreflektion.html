@@ -1,0 +1,1396 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nyårsreflektion – hur går du in i 2027? | Virya Coaching</title>
+  <meta name="description" content="Nyårsreflektion: en resa i fyra steg online i januari. Blicka tillbaka på året som gått, lyssna efter vad du längtar efter och ge det nya året en riktning som känns rätt.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+:root {
+  color-scheme: light;
+  --green: #1e3832;
+  --orange: #ff914d;
+  --beige: #f8f4e3;
+  --beige-card: #fffdf8;
+  --rosa: #ff6699;
+  --plum: #5a464c;
+  --dark: #3a2a1f;
+  --dark-bg: #2c1a12;
+  --muted: #8a7766;
+  --border: #ece3d3;
+  --font-head: "Montserrat", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-body: "Lato", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  background: var(--beige);
+  color: var(--dark);
+  font-family: var(--font-body);
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+
+.wrap {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+a { color: inherit; }
+
+/* ---------- Hero ---------- */
+
+.hero {
+  position: relative;
+  overflow: hidden;
+  background: var(--dark-bg);
+  color: var(--beige);
+  padding-bottom: 88px;
+}
+
+.blob {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(2px);
+  opacity: 0.9;
+  pointer-events: none;
+}
+
+.blob--orange {
+  width: 340px;
+  height: 340px;
+  top: -140px;
+  right: -100px;
+  background: radial-gradient(circle at 35% 35%, var(--orange), #a85224 75%);
+}
+
+.blob--rosa {
+  width: 180px;
+  height: 180px;
+  bottom: -60px;
+  left: -60px;
+  background: radial-gradient(circle at 35% 35%, var(--rosa), #9c2f56 75%);
+}
+
+.nav {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 28px 24px 0;
+}
+
+.logo {
+  font-family: var(--font-head);
+  font-weight: 700;
+  font-size: 1.25rem;
+  letter-spacing: 0.01em;
+}
+
+.logo span { color: var(--orange); font-weight: 600; }
+
+.nav-cta {
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 0.95rem;
+  padding: 10px 20px;
+  border: 1px solid rgba(248, 244, 227, 0.35);
+  border-radius: 999px;
+  transition: background 0.2s ease, border-color 0.2s ease;
+}
+
+.nav-cta:hover {
+  background: rgba(248, 244, 227, 0.1);
+  border-color: rgba(248, 244, 227, 0.6);
+}
+
+.hero-inner {
+  position: relative;
+  z-index: 2;
+  padding-top: 96px;
+  max-width: 760px;
+}
+
+.kicker {
+  font-family: var(--font-head);
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--rosa);
+  margin: 0 0 18px;
+}
+
+.kicker--dark { color: var(--orange); }
+
+.hero h1 {
+  font-family: var(--font-head);
+  font-weight: 800;
+  font-size: 3rem;
+  line-height: 1.18;
+  margin: 0 0 24px;
+  overflow-wrap: break-word;
+}
+
+.lead {
+  font-size: 1.15rem;
+  color: rgba(248, 244, 227, 0.85);
+  max-width: 560px;
+  margin: 0 0 36px;
+}
+
+.hero-actions { display: flex; gap: 16px; flex-wrap: wrap; }
+
+.btn {
+  display: inline-block;
+  text-decoration: none;
+  font-family: var(--font-head);
+  font-weight: 700;
+  font-size: 0.98rem;
+  padding: 14px 28px;
+  border-radius: 999px;
+  transition: transform 0.15s ease, box-shadow 0.15s ease, background 0.15s ease;
+}
+
+.btn--primary {
+  background: var(--orange);
+  color: #2c1a12;
+}
+
+.btn--primary:hover {
+  background: #ffa568;
+  transform: translateY(-1px);
+}
+
+.btn--ghost {
+  background: transparent;
+  color: var(--beige);
+  border: 1px solid rgba(248, 244, 227, 0.4);
+}
+
+.btn--ghost:hover {
+  border-color: rgba(248, 244, 227, 0.8);
+  transform: translateY(-1px);
+}
+
+/* ---------- Sections ---------- */
+
+.section { padding: 88px 0; }
+
+h2 {
+  font-family: var(--font-head);
+  font-weight: 700;
+  font-size: 2rem;
+  line-height: 1.25;
+  margin: 0 0 28px;
+  max-width: 640px;
+}
+
+.h2--light { color: var(--beige); }
+
+.section-lead {
+  font-size: 1.08rem;
+  color: var(--dark);
+  max-width: 640px;
+  margin: 0 0 20px;
+}
+
+.section--card { background: var(--beige-card); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+
+.grid {
+  display: grid;
+  gap: 28px;
+  margin-top: 12px;
+}
+
+.grid--3 { grid-template-columns: repeat(3, 1fr); }
+.grid--2 { grid-template-columns: 1.1fr 0.9fr; }
+.grid--align-center { align-items: start; }
+
+.card {
+  background: var(--beige);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 32px 28px;
+}
+
+.card-number {
+  font-family: var(--font-head);
+  font-weight: 800;
+  font-size: 1.6rem;
+  color: var(--orange);
+  display: block;
+  margin-bottom: 14px;
+}
+
+.card h3 {
+  font-family: var(--font-head);
+  font-size: 1.15rem;
+  margin: 0 0 10px;
+}
+
+.card p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.98rem;
+}
+
+.checklist {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.checklist li {
+  position: relative;
+  padding-left: 36px;
+  font-weight: 600;
+  color: var(--dark);
+}
+
+.checklist li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 2px;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: var(--orange);
+}
+
+.checklist li::after {
+  content: "";
+  position: absolute;
+  left: 7px;
+  top: 9px;
+  width: 8px;
+  height: 4px;
+  border-left: 2px solid #2c1a12;
+  border-bottom: 2px solid #2c1a12;
+  transform: rotate(-45deg);
+}
+
+.section--dark {
+  background: var(--dark-bg);
+  color: var(--beige);
+}
+
+.quote {
+  background: rgba(248, 244, 227, 0.06);
+  border: 1px solid rgba(248, 244, 227, 0.14);
+  border-radius: 18px;
+  padding: 28px;
+  margin: 0;
+}
+
+.quote p {
+  margin: 0 0 16px;
+  font-size: 1rem;
+  color: rgba(248, 244, 227, 0.92);
+}
+
+.quote cite {
+  font-style: normal;
+  font-weight: 700;
+  color: var(--rosa);
+  font-size: 0.9rem;
+}
+
+.section--contact { text-align: left; }
+
+.footer {
+  padding: 32px 24px 48px;
+  color: var(--muted);
+  font-size: 0.9rem;
+  border-top: 1px solid var(--border);
+}
+
+@media (max-width: 860px) {
+  .grid--3 { grid-template-columns: 1fr; }
+  .grid--2 { grid-template-columns: 1fr; }
+  .hero h1 { font-size: 2.2rem; }
+  .hero-inner { padding-top: 72px; }
+  .section { padding: 64px 0; }
+  .hide-mobile { display: none; }
+}
+
+/* ---------- Tillägg: två inriktningar ---------- */
+
+.nav-links { display: flex; gap: 28px; }
+.nav-links a { text-decoration: none; font-weight: 700; font-size: 0.95rem; opacity: 0.85; }
+.nav-links a:hover { opacity: 1; color: var(--orange); }
+
+.grid--2-equal { grid-template-columns: 1fr 1fr; }
+
+.card-tag {
+  display: inline-block;
+  font-family: var(--font-head);
+  font-weight: 700;
+  font-size: 0.78rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--orange);
+  background: rgba(255, 145, 77, 0.16);
+  border-radius: 999px;
+  padding: 4px 12px;
+  margin-bottom: 14px;
+}
+
+.card h3 + p, .card p + p { margin-top: 10px; }
+.card-sub { color: var(--dark) !important; font-weight: 700; }
+.card-meta { font-size: 0.92rem !important; }
+.card--plain { background: var(--beige-card); }
+
+.stack { display: flex; flex-direction: column; gap: 20px; }
+
+.checklist--row {
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 16px 40px;
+  margin-top: 40px;
+}
+
+.note { color: var(--muted); margin: 28px 0 0; max-width: 640px; }
+.stack .note { margin: 0; }
+
+.steps {
+  list-style: none;
+  counter-reset: step;
+  margin: 12px 0 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 28px;
+}
+.steps li { counter-increment: step; }
+.steps li::before {
+  content: counter(step);
+  display: block;
+  font-family: var(--font-head);
+  font-weight: 800;
+  font-size: 2.6rem;
+  line-height: 1;
+  color: var(--orange);
+  margin-bottom: 12px;
+}
+.steps h3 { font-family: var(--font-head); font-size: 1.05rem; margin: 0 0 8px; }
+.steps p { margin: 0; color: var(--muted); font-size: 0.98rem; }
+
+.clients { margin: 40px 0 0; color: rgba(248, 244, 227, 0.75); }
+
+.btn--outline { border: 1px solid var(--dark); color: var(--dark); }
+.btn--outline:hover { background: rgba(58, 42, 31, 0.06); transform: translateY(-1px); }
+
+.contact-line { margin-top: 24px; color: var(--muted); }
+.contact-line a { text-decoration: none; }
+
+@media (max-width: 860px) {
+  .nav-links { display: none; }
+  .grid--2-equal { grid-template-columns: 1fr; }
+  .steps { grid-template-columns: 1fr 1fr; }
+  .checklist--row { flex-direction: column; }
+}
+
+.wrap.section { padding: 88px 24px; }
+@media (max-width: 860px) { .wrap.section { padding: 64px 24px; } }
+
+/* ---------- Flersidig webbplats ---------- */
+
+a.logo { text-decoration: none; }
+.nav-links a[aria-current="page"] { color: var(--orange); opacity: 1; }
+
+.hero-grid {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 56px;
+  align-items: center;
+}
+.hero--split .hero-grid { grid-template-columns: 1.25fr 0.75fr; }
+.hero-grid .hero-inner { padding-top: 80px; max-width: 680px; margin: 0; }
+.hero--page { padding-bottom: 72px; }
+.hero--page h1 { font-size: 2.6rem; }
+.hero-photo { padding-top: 64px; }
+.hero-photo img {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: top;
+  border-radius: 200px 200px 24px 24px;
+  display: block;
+}
+
+.section-lead--light { color: rgba(248, 244, 227, 0.85); }
+
+.card { display: flex; flex-direction: column; }
+.card-link {
+  margin-top: auto;
+  padding-top: 18px;
+  font-family: var(--font-head);
+  font-weight: 700;
+  color: var(--orange);
+  text-decoration: none;
+}
+.card-link:hover, .text-link:hover { text-decoration: underline; }
+.text-link { font-family: var(--font-head); font-weight: 700; color: var(--orange); text-decoration: none; }
+.card a { color: var(--orange); }
+
+.model {
+  list-style: none;
+  margin: 32px 0 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+}
+.model li {
+  position: relative;
+  background: var(--beige);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 28px;
+}
+.section--card .model li { background: var(--beige); }
+.model li:not(:last-child)::after {
+  content: "→";
+  position: absolute;
+  right: -24px;
+  top: 26px;
+  font-family: var(--font-head);
+  font-weight: 800;
+  font-size: 1.3rem;
+  color: var(--orange);
+}
+.model-word {
+  display: block;
+  font-family: var(--font-head);
+  font-weight: 800;
+  font-size: 1.5rem;
+  color: var(--orange);
+  margin-bottom: 10px;
+}
+.model p { margin: 0; color: var(--dark); }
+.model + .steps { margin-top: 56px; }
+
+.question-list {
+  list-style: none;
+  margin: 8px 0 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px 28px;
+  max-width: 900px;
+}
+.question-list li {
+  font-family: var(--font-head);
+  font-weight: 600;
+  font-size: 1.08rem;
+  padding: 16px 20px;
+  background: var(--beige-card);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+}
+
+.checklist--grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px 40px; max-width: 900px; }
+
+.split { display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 56px; align-items: center; }
+.split--reverse { grid-template-columns: 0.8fr 1.2fr; }
+.split--reverse > img { order: -1; }
+.photo { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: top; border-radius: 24px; display: block; }
+
+.faq { max-width: 760px; display: flex; flex-direction: column; gap: 12px; }
+.faq details {
+  background: var(--beige-card);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 18px 22px;
+}
+.faq summary { font-family: var(--font-head); font-weight: 700; cursor: pointer; }
+.faq details p { margin: 12px 0 0; color: var(--muted); }
+
+.cta-band { background: var(--orange); }
+.cta-inner { display: flex; align-items: center; justify-content: space-between; gap: 32px; flex-wrap: wrap; }
+.cta-band h2 { margin: 0 0 8px; color: #2c1a12; }
+.cta-band p { margin: 0; max-width: 560px; color: #2c1a12; }
+.btn--dark { background: var(--dark-bg); color: var(--beige); }
+.btn--dark:hover { background: #45291c; transform: translateY(-1px); }
+
+.highlight {
+  margin-top: 40px;
+  padding: 32px;
+  border-radius: 18px;
+  background: rgba(255, 102, 153, 0.1);
+  border: 1px solid rgba(255, 102, 153, 0.3);
+  max-width: 760px;
+}
+.highlight h3 { font-family: var(--font-head); margin: 0 0 10px; }
+.highlight p:last-child { margin: 0; }
+
+.clients-label { margin: 48px 0 14px; color: rgba(248, 244, 227, 0.7); font-size: 0.9rem; }
+ul.clients { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 12px; }
+ul.clients li {
+  font-family: var(--font-head);
+  font-weight: 700;
+  padding: 10px 18px;
+  border: 1px solid rgba(248, 244, 227, 0.2);
+  border-radius: 999px;
+  color: var(--beige);
+}
+
+.energy-list { max-width: 760px; padding-left: 22px; margin: 8px 0 0; }
+.energy-list li { margin-bottom: 12px; font-size: 1.08rem; padding-left: 6px; }
+.energy-list li::marker { font-family: var(--font-head); font-weight: 800; color: var(--orange); }
+.note a { color: var(--orange); font-weight: 700; }
+
+.articles { display: flex; flex-direction: column; gap: 16px; max-width: 820px; }
+.article { background: var(--beige-card); border: 1px solid var(--border); border-radius: 18px; padding: 26px 28px; }
+.article summary { cursor: pointer; list-style: none; }
+.article summary::-webkit-details-marker { display: none; }
+.article summary h3 { font-family: var(--font-head); font-size: 1.2rem; margin: 0 0 6px; }
+.article summary p { margin: 0; color: var(--muted); }
+.article summary::after { content: "Läs mer ↓"; display: block; margin-top: 12px; font-family: var(--font-head); font-weight: 700; color: var(--orange); }
+.article[open] summary::after { content: "Stäng ↑"; }
+.article-body { margin-top: 18px; border-top: 1px solid var(--border); padding-top: 18px; }
+.article-body ul { padding-left: 20px; }
+
+.footer { border-top: 1px solid var(--border); padding: 56px 0 32px; }
+.footer-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 32px; }
+.footer-grid a { display: block; text-decoration: none; margin-bottom: 6px; color: var(--dark); }
+.footer-grid a:hover { color: var(--orange); }
+.footer-grid p { margin: 0 0 8px; }
+.footer-h { font-family: var(--font-head); font-weight: 700; color: var(--dark); }
+.logo--dark { color: var(--dark); }
+.footer-small { margin-top: 32px; font-size: 0.85rem; }
+
+@media (max-width: 960px) {
+  .nav { flex-wrap: wrap; gap: 14px; }
+  .nav-links {
+    display: flex;
+    order: 3;
+    width: 100%;
+    overflow-x: auto;
+    gap: 20px;
+    padding-bottom: 6px;
+    white-space: nowrap;
+  }
+  .hero--split .hero-grid { grid-template-columns: 1fr; gap: 0; }
+  .hero-photo { padding-top: 40px; max-width: 320px; }
+  .hero-grid .hero-inner { padding-top: 48px; }
+  .hero--page h1 { font-size: 2rem; }
+  .model { grid-template-columns: 1fr; }
+  .model li:not(:last-child)::after { content: "↓"; right: auto; left: 28px; top: auto; bottom: -30px; }
+  .model { gap: 36px; }
+  .question-list, .checklist--grid { grid-template-columns: 1fr; }
+  .split, .split--reverse { grid-template-columns: 1fr; }
+  .split--reverse > img { order: 0; }
+  .photo { max-width: 360px; }
+  .footer-grid { grid-template-columns: 1fr; }
+  .steps { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 520px) {
+  .steps { grid-template-columns: 1fr; }
+}
+.card-tag, .card-number { align-self: flex-start; }
+
+/* ===== Valt utseende (nov 2026): färger "Ljus och lugn" + design "Energilinjen" ===== */
+/* Tema 1: Ljus och lugn – beige bas, orange som accent, rosa som detalj */
+.hero { background: var(--beige); color: var(--dark); }
+.hero .lead { color: var(--dark); }
+.hero .kicker { color: #d6336c; }
+.nav-cta { border-color: rgba(58,42,31,.3); }
+.nav-cta:hover { background: rgba(58,42,31,.06); border-color: rgba(58,42,31,.6); }
+.btn--ghost { color: var(--dark); border-color: rgba(58,42,31,.35); }
+.blob--orange { width: 520px; height: 520px; top: -220px; right: -160px; opacity: .55; }
+.blob--rosa { opacity: .35; }
+.hero-photo img { box-shadow: 0 24px 60px rgba(181,72,31,.18); }
+body { background: #fffdf8; }
+.section--card { background: var(--beige); }
+.section--dark { background: #fff1e6; color: var(--dark); }
+.section--dark .h2--light { color: var(--dark); }
+.section--dark .kicker { color: var(--orange); }
+.quote { background: #fffdf8; border-color: #f3d9c4; }
+.quote p { color: var(--dark); }
+.quote cite { color: #d6336c; }
+ul.clients li { color: var(--dark); border-color: #f0cdb3; background: #fffdf8; }
+.clients-label { color: var(--muted); }
+.cta-band { background: var(--rosa); }
+.cta-band h2, .cta-band p { color: #2c1a12; }
+
+/* ===== Pauspling-inspirerad enkelsidesstruktur (nov 2026) ===== */
+
+.banner-placeholder {
+  width: 100%;
+  height: 50vh;
+  min-height: 320px;
+  max-height: 520px;
+  overflow: hidden;
+  background: var(--beige-card);
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+
+.dash-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 12px; }
+.dash-list li { position: relative; padding-left: 20px; color: var(--dark); }
+.dash-list li::before { content: "–"; position: absolute; left: 0; color: var(--orange); font-weight: 700; }
+
+.offer-grid { grid-template-columns: repeat(3, 1fr); gap: 40px; }
+.offer {
+  background: var(--beige-card);
+  border: none;
+  border-left: 3px solid var(--orange);
+  border-radius: 0;
+  padding: 40px 32px;
+}
+.offer:nth-child(2) { border-left-color: var(--rosa); }
+.offer:nth-child(3) { border-left-color: var(--plum); }
+.offer h3 { font-family: var(--font-head); font-size: 1.2rem; margin: 0 0 14px; }
+.offer p { color: var(--dark); margin: 0 0 14px; }
+.offer p.card-sub { margin: 20px 0 10px; }
+
+.tier-box {
+  margin: 28px 0;
+  border-left: 2px solid var(--orange);
+  padding-left: 24px;
+}
+.tier-box > p:first-child { margin-top: 0; }
+.tier-box .module-list { margin-bottom: 0; }
+
+/* Hållbar prestation – egen sektionsfärg (plommon, med orange som accent) */
+#hallbar-prestation {
+  background: var(--plum);
+  color: #F9EDE9;
+}
+#hallbar-prestation .kicker--dark { color: var(--orange); }
+#hallbar-prestation h2 { color: #F9EDE9; }
+#hallbar-prestation .section-lead { color: rgba(249, 237, 233, 0.82); }
+#hallbar-prestation .card-sub { color: #F9EDE9 !important; }
+#hallbar-prestation .note { color: rgba(249, 237, 233, 0.65); }
+#hallbar-prestation .note a { color: var(--orange); }
+#hallbar-prestation .tier-box > p { color: #F9EDE9; }
+#hallbar-prestation .module-list li::before { color: #fff; }
+#hallbar-prestation .module-list li.module-list__add { border-top-color: rgba(249, 237, 233, 0.25); }
+#hallbar-prestation .module-list strong { color: #F9EDE9; }
+#hallbar-prestation .dash-list li { color: #F9EDE9; }
+#hallbar-prestation .btn--ghost { color: #F9EDE9; border-color: rgba(249, 237, 233, 0.4); }
+#hallbar-prestation .btn--ghost:hover { border-color: rgba(249, 237, 233, 0.8); }
+
+#om { background: var(--beige-card); }
+
+.about-grid { grid-template-columns: 1.2fr 0.8fr; align-items: start; }
+.quote-box {
+  background: var(--beige);
+  border-left: 3px solid var(--orange);
+  padding: 40px;
+}
+.quote-box h3 { font-family: var(--font-head); margin: 0 0 18px; font-size: 1.05rem; }
+.quote-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 20px; }
+.quote-list li { color: var(--dark); font-size: 0.98rem; }
+.quote-list li::before { content: "– "; color: var(--orange); font-weight: 700; }
+.quote-list cite { display: block; margin-top: 6px; font-style: normal; font-weight: 700; color: #d6336c; font-size: 0.88rem; }
+
+.module-list {
+  list-style: none;
+  counter-reset: module;
+  max-width: 760px;
+  margin: 20px 0 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+.module-list li {
+  counter-increment: module;
+  font-size: 1.05rem;
+}
+.module-list li::before {
+  content: counter(module) ".";
+  font-family: var(--font-head);
+  font-weight: 800;
+  color: var(--orange);
+  margin-right: 6px;
+}
+.module-list li.module-list__add {
+  counter-increment: none;
+  margin-top: 4px;
+  padding-top: 18px;
+  border-top: 1px solid var(--border);
+}
+.module-list li.module-list__add::before { content: "+"; }
+.module-list strong { color: var(--dark); }
+
+.contact-grid { grid-template-columns: 1fr 1fr; align-items: start; }
+.contact-rows { display: flex; flex-direction: column; gap: 22px; }
+.contact-rows h3 { font-family: var(--font-head); margin: 0 0 4px; font-size: 1.1rem; }
+.contact-rows strong { display: block; font-family: var(--font-head); margin-bottom: 2px; }
+.contact-rows a { color: var(--orange); text-decoration: none; }
+.contact-rows a:hover { text-decoration: underline; }
+.contact-panel {
+  background: var(--beige-card);
+  border-radius: 4px;
+  padding: 40px;
+}
+.contact-panel h3 { font-family: var(--font-head); margin: 0 0 14px; font-size: 1.1rem; }
+.contact-panel p { color: var(--muted); margin: 0 0 20px; }
+
+.footer--simple { text-align: center; background: var(--orange); color: #2c1a12; }
+.footer--simple p { margin: 0; }
+.footer--simple p + p { color: rgba(44, 26, 18, 0.7) !important; }
+
+@media (max-width: 860px) {
+  .offer-grid { grid-template-columns: 1fr; }
+  .about-grid { grid-template-columns: 1fr; }
+  .contact-grid { grid-template-columns: 1fr; }
+}
+
+/* Design 1: Energilinjen – ljus bas, en fri orange linje som motiv, raka bilder med förskjuten ram */
+.blob { display: none; }
+.hero { padding-bottom: 150px; }
+.hero::after {
+  content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 190px; pointer-events: none;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 190' preserveAspectRatio='none'%3E%3Cpath d='M-20 150 C 180 60 300 190 470 120 C 600 66 610 20 560 30 C 510 42 540 120 640 128 C 800 140 900 40 1080 70 C 1240 96 1320 160 1460 90' fill='none' stroke='%23FF914D' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat center bottom / 100% 100%;
+}
+.hero-photo { position: relative; isolation: isolate; }
+.hero-photo img { border-radius: 4px; position: relative; z-index: 1; box-shadow: none !important; }
+.card, .quote, .model li, .question-list li, .faq details, .article, .highlight { border-radius: 6px; }
+.photo { border-radius: 4px; box-shadow: 18px 18px 0 var(--orange); }
+.model li { background: transparent !important; border: none; border-top: 3px solid var(--orange); padding: 22px 4px 0; }
+.model li:not(:last-child)::after { top: 18px; right: -22px; }
+.cta-band { background: var(--orange) !important; }
+  </style>
+  <style>
+    .hero-note { margin: 14px 0 0; color: var(--muted); font-size: 0.95rem; }
+
+    /* Luftigare text */
+    .narrow { max-width: 680px; }
+    .big-list { gap: 16px; }
+    .big-list li { font-size: 1.12rem; }
+    .punch { font-family: var(--font-head); font-weight: 700; font-size: 1.2rem; color: var(--dark); margin: 28px 0 0; }
+
+    /* Kundcitat */
+    .quote-feature {
+      margin: 0;
+      padding: 36px 36px 32px;
+      background: var(--beige);
+      border-left: 3px solid var(--rosa);
+    }
+    .quote-feature p { font-size: 1.1rem; font-style: italic; margin: 0 0 16px; }
+    .quote-feature cite, .quote cite { font-style: normal; font-weight: 700; color: #d6336c; font-size: 0.92rem; }
+    .quotes { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; margin-top: 12px; }
+    .quote p { font-style: italic; font-size: 1.05rem; }
+
+    /* Tre delar – inte en process, så inga pilar */
+    .model--parts li:not(:last-child)::after { content: none; }
+    .model-outcome { margin-top: 14px !important; font-style: italic; color: var(--muted) !important; }
+
+    .steps--3 { grid-template-columns: repeat(3, 1fr); gap: 40px; }
+    .price-box { margin-top: 48px; padding: 28px 32px; background: var(--beige-card); border-left: 3px solid var(--orange); max-width: 760px; }
+    .price-box p { margin: 0 0 8px; }
+    .price-box p:last-child { margin: 0; color: var(--muted); }
+    .placeholder-text { background: rgba(255, 145, 77, 0.18); padding: 0 6px; border-radius: 3px; }
+
+    .cta-band { padding: 88px 0; }
+    .cta-band .small { margin-top: 14px; font-size: 0.92rem; opacity: 0.8; }
+    .center-actions { margin-top: 40px; }
+
+    @media (max-width: 960px) {
+      .quotes { grid-template-columns: 1fr; }
+      .steps--3 { grid-template-columns: 1fr; }
+      .hero-photo .img-ph { max-width: 320px; }
+    }
+  </style>
+  <style>
+    /* ---------- Produktsida: avskalad, centrerad topp ---------- */
+    .hero--product { padding-bottom: 170px; text-align: center; }
+    .nav--logo { justify-content: center; }
+    .hero--product .hero-inner { max-width: 820px; margin: 0 auto; padding-top: 88px; }
+    .hero--product h1 { font-size: 4.2rem; line-height: 1.05; margin: 0 0 22px; }
+    .hero-sub {
+      font-family: var(--font-head);
+      font-weight: 700;
+      font-size: 1.7rem;
+      line-height: 1.3;
+      margin: 0 auto 26px;
+      max-width: 700px;
+    }
+    .hero--product .lead { margin: 0 auto 36px; max-width: 600px; }
+    .hero--product .hero-actions { justify-content: center; }
+
+    /* Fristående citatblock (samma stil som kundcitaten längre ner) */
+    .quote-band { background: #fff1e6; padding: 72px 0; }
+    .quote--single { max-width: 760px; margin: 0 auto; text-align: center; padding: 40px 44px; }
+    .quote--single p { font-size: 1.15rem; }
+
+    .footer--product { padding: 40px 0; }
+    .footer--product p { margin: 0; }
+    .footer--product .footer-company { font-weight: 700; color: #2c1a12; }
+    .footer--product .footer-product { margin-top: 4px; color: #2c1a12 !important; }
+
+    @media (max-width: 960px) {
+      .hero--product h1 { font-size: 2.9rem; }
+      .hero-sub { font-size: 1.35rem; }
+      .hero--product .hero-inner { padding-top: 56px; }
+      .quote--single { padding: 32px 26px; }
+    }
+    /* Om mig: text till vänster, bild till höger med ljus förskjuten platta */
+    .about-section { background: #fffdf8; border-top: 1px solid var(--border); }
+    .about-split { display: grid; grid-template-columns: 1.25fr 0.75fr; gap: 72px; align-items: center; }
+    .about-text h2 { max-width: none; }
+    .about-photo { position: relative; padding: 0 0 32px 32px; }
+    .about-photo::before {
+      content: ""; position: absolute; left: 0; bottom: 0; top: 32px; right: 32px;
+      background: var(--beige);
+    }
+    .about-photo img {
+      position: relative; display: block; width: 100%;
+      aspect-ratio: 4 / 5; object-fit: cover; object-position: top;
+    }
+    .quotes--3 { grid-template-columns: repeat(3, 1fr); }
+    @media (max-width: 960px) {
+      .about-split { grid-template-columns: 1fr; gap: 40px; }
+      .about-photo { max-width: 380px; }
+      .quotes--3 { grid-template-columns: 1fr; }
+    }
+    .nav--logo { justify-content: flex-start !important; }
+    /* Sidfot: sandfärgad (byt till footer--white för vit) */
+    .footer--sand { background: var(--beige); border-top: none; }
+    .footer--white { background: #fffdf8; border-top: none; }
+    .footer--sand .footer-company, .footer--white .footer-company { color: var(--dark); }
+    .footer--sand .footer-product, .footer--white .footer-product { color: var(--muted) !important; }
+    /* ---------- Färre fyrkanter: linjer i stället för rutor ---------- */
+    /* Riktning, energi, relationer: vertikal linje som på startsidan */
+    .model--parts li {
+      border-top: none !important;
+      border-left: 3px solid var(--orange);
+      padding: 4px 0 4px 28px !important;
+      border-radius: 0 !important;
+    }
+
+    /* Kundcitat utan ruta – bara en vertikal linje */
+    .quote {
+      background: transparent !important;
+      border: none !important;
+      border-left: 3px solid var(--rosa) !important;
+      border-radius: 0 !important;
+      padding: 4px 0 4px 28px !important;
+    }
+    .quote--single {
+      border-left: none !important;
+      text-align: center;
+      padding: 0 !important;
+    }
+    .quote--single p { font-size: 1.3rem; line-height: 1.55; }
+    .quote--single::before {
+      content: ""; display: block; width: 48px; height: 3px;
+      background: var(--rosa); margin: 0 auto 28px;
+    }
+
+    /* Vanliga frågor: tunna skiljelinjer i stället för rutor */
+    .faq { gap: 0; }
+    .faq details {
+      background: transparent;
+      border: none;
+      border-bottom: 1px solid #e3d6c0;
+      border-radius: 0 !important;
+      padding: 20px 0;
+    }
+    .faq details:first-child { border-top: 1px solid #e3d6c0; }
+
+    /* Prisrutan: bara linjen kvar */
+    .price-box { background: transparent; padding: 4px 0 4px 28px; }
+    /* Kundröster: citaten under varandra med tunn linje (som "Sagt om boken" på pauspling.com) */
+    .quotes--3 { display: flex; flex-direction: column; gap: 36px; max-width: 820px; margin-top: 8px; }
+    .quotes--3 .quote {
+      border-left: 2px solid var(--orange) !important;
+      padding: 2px 0 2px 26px !important;
+    }
+    .quotes--3 .quote p { font-size: 1.05rem; line-height: 1.7; margin: 0 0 10px; }
+    .quotes--3 .quote cite { display: block; font-size: 0.92rem; }
+    .more-link { display: inline-block; margin-top: 24px; }
+    /* Kundröster: plommon med ljus text, som Hållbar prestation på startsidan */
+    #klienter { background: var(--plum); color: #F9EDE9; border: none; }
+    #klienter .kicker { color: var(--orange); }
+    #klienter h2 { color: #F9EDE9; }
+    #klienter .quote p { color: rgba(249, 237, 233, 0.88); }
+    #klienter .quote cite { color: #F9EDE9; font-weight: 700; }
+    /* Robins citat: samma manér som kundrösterna (plommon, ljus text, tunn orange linje) */
+    .quote-band { background: var(--plum) !important; padding: 80px 0 !important; }
+    .quote--single {
+      text-align: left !important;
+      max-width: 820px !important;
+      margin: 0 !important;
+      border-left: 2px solid var(--orange) !important;
+      padding: 2px 0 2px 26px !important;
+    }
+    .quote--single::before { content: none !important; }
+    .quote--single p { font-size: 1.15rem !important; line-height: 1.7; color: rgba(249, 237, 233, 0.88) !important; margin: 0 0 10px !important; }
+    .quote--single cite { display: block; color: #F9EDE9 !important; font-weight: 700; font-size: 0.92rem; }
+    /* ===== Steg 1–3 (designanalys): färgroller, läsbarhet, lugnare bakgrundsrytm ===== */
+
+    /* Steg 1 + 2: färgroller och kontrast */
+    :root {
+      --text-accent: var(--orange); /* huvudfärgen orange, samma som startsidan */
+      --muted: #6F5D50;         /* mörkare grå (6,2:1 mot vitt) */
+      --orange-on-plum: var(--orange);
+    }
+    .kicker, .kicker--dark, .hero .kicker { color: var(--text-accent) !important; }
+    .model-word { color: var(--text-accent) !important; }
+    .text-link, .more-link { color: var(--text-accent) !important; }
+    .steps li::before { color: var(--text-accent) !important; }
+    .model-outcome { color: var(--muted) !important; }
+    .steps p, .note, .hero-note, .faq details p { color: var(--muted) !important; }
+    .placeholder-text { background: rgba(181, 72, 31, 0.1); }
+    #klienter .kicker { color: var(--orange-on-plum) !important; }
+    #klienter .quote cite, .quote cite { color: #F9EDE9; }
+
+    /* Steg 3: bakgrundsrytm – sand, vitt-flöde, sand, vitt, plommon, vitt, orange, sand */
+    .section--plain { background: #fffdf8; border: none; }
+    .section--sand { background: var(--beige); border: none; }
+    #kanner-du-igen-dig { padding-bottom: 32px; }
+    .section--tight-top { padding-top: 0; }
+    .about-section { border-top: none; }
+
+    /* Robins citat på vitt – samma manér, men mörk text */
+    .quote-band--light { background: #fffdf8 !important; padding: 32px 0 0 !important; }
+    .quote-band--light .quote--single p { color: var(--dark) !important; font-size: 1.3rem !important; }
+    .quote-band--light .quote--single cite { color: var(--text-accent) !important; }
+    .quote-band--light + .section--plain { padding-top: 72px; }
+    /* Nyårsreflektion: citatet efter Fyra frågor – jämn luft ovanför och under */
+    #for-vem { padding-bottom: 0; }
+    #for-vem + .quote-band--light { padding: 64px 0 88px !important; }
+    #for-vem + .quote-band--light .quote--single { text-align: center !important; border-left: none !important; padding-left: 0 !important; margin: 0 auto !important; }
+    /* För vem: centrerat påstående, samma stil som rubriker */
+    .for-vem { text-align: center; padding-top: 48px; }
+    .for-vem__text { font-family: var(--font-head); font-weight: 700; font-size: 1.9rem; line-height: 1.35; letter-spacing: -0.02em; color: var(--dark); max-width: 820px; margin: 0 auto; text-wrap: balance; }
+    @media (max-width: 960px) { .for-vem { padding-top: 40px; } .for-vem__text { font-size: 1.4rem; } }
+
+    /* ===== PDF-upplägg (december 2026) ===== */
+    /* Lekfullt citat i handritad ögla + Vad du kan förvänta dig, på rosa botten som i PDF:en */
+    .expect { background: #FBE4E1; }
+    .expect-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 72px; align-items: center; }
+    .loop-quote { position: relative; padding: 88px 64px 88px 72px; }
+    .loop-quote__line { position: absolute; top: -8px; left: -28px; width: calc(100% + 56px); height: calc(100% + 16px); overflow: visible; }
+    .loop-quote p { position: relative; margin: 0; font-family: var(--font-head); font-weight: 800; font-size: 2.1rem; line-height: 1.22; color: #D9601C; letter-spacing: -0.01em; }
+    .expect-list h2 { margin-top: 0; }
+    .expect .checklist li::before { color: #D9601C; }
+    @media (max-width: 960px) {
+      .expect-grid { grid-template-columns: 1fr; gap: 40px; }
+      .loop-quote { padding: 84px 40px 84px 60px; }
+      .loop-quote__line { left: -12px; width: calc(100% + 20px); }
+      .loop-quote p { font-size: 1.4rem; }
+    }
+
+    /* Steg för steg: ljus botten, kort med rosa rubrikband och orange pil (säsongsvarianten) */
+    .steg { background: #fffdf8; padding-bottom: 40px; }
+    .steg-head { display: flex; justify-content: space-between; align-items: flex-start; }
+    .steg h2 { color: var(--dark-bg); margin: 0 0 40px; font-size: 2.6rem; }
+    .steg-arrow { width: 64px; height: 88px; margin: 8px 6% 0 0; flex-shrink: 0; }
+    .steg-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .steg-card { background: var(--beige); border-radius: 6px; overflow: hidden; border-top: 3px solid var(--orange); }
+    .steg-card h3 { background: #FBE4E1; margin: 0; padding: 14px 26px; font-size: 1.05rem; color: var(--dark-bg); }
+    .steg-card p { margin: 0; padding: 22px 26px 28px; color: var(--dark-bg); }
+    @media (max-width: 960px) {
+      .steg h2 { font-size: 2rem; margin-bottom: 28px; }
+      .steg-arrow { width: 48px; height: 66px; }
+      .steg-cards { grid-template-columns: 1fr; }
+    }
+    /* Resan i cirkel: rosa botten, frågan i ögla, veckorna i två kolumner (som PDF-sida 6) */
+    .cirkel { background: #FBE4E1; }
+    .cirkel-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px 72px; align-items: start; }
+    .cirkel-col { display: flex; flex-direction: column; gap: 36px; }
+    .cirkel-intro h2 { margin-top: 0; }
+    .vecka h3 { font-size: 1.1rem; margin: 0 0 8px; }
+    .vecka p { margin: 0; }
+    @media (max-width: 960px) {
+      .cirkel-grid { grid-template-columns: 1fr; gap: 32px; }
+      .cirkel-col { gap: 32px; }
+    }
+    /* Jag som guidar dig: stor rubrik, sedan namnet */
+    .guide-title { font-size: 2.6rem; margin: 0 0 36px; }
+    .about-name { font-family: var(--font-head); font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: #D6336C; font-size: 1.15rem; margin: 0 0 14px; }
+    @media (max-width: 960px) { .guide-title { font-size: 2rem; margin-bottom: 24px; } }
+    /* ===== Steg 4: tydligare layout ===== */
+    .two-col { display: grid; grid-template-columns: 0.8fr 1.2fr; gap: 64px; align-items: start; }
+    .two-col__head h2 { margin-bottom: 0; }
+    .two-col__body .faq { max-width: none; }
+
+    .statement { text-align: center; }
+    .statement h2 { margin-left: auto; margin-right: auto; }
+    .statement__text {
+      font-size: 1.35rem;
+      line-height: 1.6;
+      max-width: 720px;
+      margin: 0 auto;
+      color: var(--dark);
+    }
+
+    #fragor { padding-top: 24px; }
+    .faq details:first-child { border-top: none; padding-top: 6px; }
+
+    @media (max-width: 960px) {
+      .two-col { grid-template-columns: 1fr; gap: 24px; }
+      .statement__text { font-size: 1.15rem; }
+    }
+    /* ===== Steg 5: typografi ===== */
+    body { font-size: 17px; line-height: 1.7; }
+    h1, h2, .hero-sub, .model-word, .punch { letter-spacing: -0.02em; }
+    .hero--product h1 { letter-spacing: -0.035em; }
+    h2 { font-size: 2.15rem; line-height: 1.2; }
+    .section-lead { font-size: 1.12rem; }
+    .big-list li { font-size: 1.15rem; }
+    .kicker { font-size: 0.85rem !important; letter-spacing: 0.12em; }
+    .steps p, .model p { font-size: 1rem; }
+    .steps h3 { font-size: 1.1rem; letter-spacing: -0.01em; }
+    .faq summary { font-size: 1.05rem; }
+    h1, h2, h3, .hero-sub, .statement__text, .lead { text-wrap: balance; }
+    @media (max-width: 960px) {
+      body { font-size: 16.5px; }
+      h2 { font-size: 1.75rem; }
+    }
+    /* ===== Steg 6: moderna detaljer ===== */
+
+    /* Energilinjen återkommer – spegelvänd, som avslutning före "Redo att ta första steget?" */
+    #fragor { position: relative; padding-bottom: 200px; }
+    #fragor::after {
+      content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 170px; pointer-events: none;
+      background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 190' preserveAspectRatio='none'%3E%3Cpath d='M-20 150 C 180 60 300 190 470 120 C 600 66 610 20 560 30 C 510 42 540 120 640 128 C 800 140 900 40 1080 70 C 1240 96 1320 160 1460 90' fill='none' stroke='%23FF914D' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat center bottom / 100% 100%;
+      transform: scaleX(-1);
+    }
+
+    /* Större bild på Funda */
+    .about-split { grid-template-columns: 1fr 1fr; gap: 64px; }
+    .about-photo { max-width: 500px; justify-self: end; width: 100%; }
+
+    /* Mjuk intoning när man skrollar (bara när JavaScript är på, och inte för den som valt reducerad rörelse) */
+    @media (prefers-reduced-motion: no-preference) {
+      .js .reveal { opacity: 0; transform: translateY(24px); transition: opacity 0.8s ease, transform 0.8s ease; }
+      .js .reveal.is-visible { opacity: 1; transform: none; }
+    }
+    @media (max-width: 960px) {
+      .about-split { grid-template-columns: 1fr; gap: 40px; }
+      .about-photo { justify-self: start; max-width: 380px; }
+      #fragor { padding-bottom: 140px; }
+      #fragor::after { height: 110px; }
+    }
+    /* ===== Steg 7: lugnare avslutning – sand, centrerat, knappen lyser ===== */
+    .closing { background: var(--beige); text-align: center; padding: 104px 0 88px; }
+    .closing h2 { font-size: 2.6rem; margin: 0 auto 24px; }
+    .closing__text { max-width: 600px; margin: 0 auto 12px; font-size: 1.12rem; color: var(--dark); }
+    .closing__actions { justify-content: center; margin-top: 36px; }
+    .btn--large { padding: 17px 36px; font-size: 1.05rem; }
+    .footer--sand { border-top: 1px solid var(--border) !important; }
+    @media (max-width: 960px) { .closing h2 { font-size: 2rem; } .closing { padding: 72px 0 64px; } }
+    /* Enhetligt med startsidan: orange sidfot (kännetecken) och linjesystem */
+    .footer--orange { background: var(--orange); border-top: none !important; }
+    .footer--orange .footer-company { color: #2c1a12; }
+    .footer--orange .footer-product { color: rgba(44, 26, 18, 0.75) !important; }
+    /* 3 px = strukturella linjer, 2 px = citat och kompletterande information */
+    .price-box { border-left-width: 2px !important; }
+    /* Sidfot i plommon (samma på startsida och landningssidor) */
+    html body footer.footer.footer { background: var(--plum); border-top: none; }
+    html body footer.footer.footer p { color: #F9EDE9 !important; }
+    html body footer.footer.footer p + p { color: rgba(249, 237, 233, 0.75) !important; }
+    .crosslink { margin: 40px 0 0; font-size: 0.95rem; color: var(--muted); }
+    .crosslink a { font-family: var(--font-head); font-weight: 700; color: var(--orange); text-decoration: none; }
+    .crosslink a:hover { text-decoration: underline; }
+  </style>
+  <style>
+    /* ===== Nyårsreflektion: egna detaljer ===== */
+    .hero--product .kicker { margin-bottom: 22px; }
+    .hero--product h1 { font-size: 3.8rem; }
+
+    /* De fyra frågorna – stora, med luft, en i taget */
+    .questions {
+      list-style: none; margin: 8px 0 0; padding: 0;
+      display: grid; grid-template-columns: 1fr 1fr; gap: 44px 64px; max-width: 920px;
+    }
+    .questions li {
+      font-family: var(--font-head); font-weight: 700; font-size: 1.7rem; line-height: 1.25;
+      letter-spacing: -0.02em; color: var(--dark);
+      border-left: 3px solid var(--orange); padding: 4px 0 4px 26px;
+    }
+    .questions li:nth-child(even) { border-left-color: var(--rosa); }
+    .questions-after { margin-top: 56px !important; max-width: 680px; }
+
+    /* Resan i fyra steg */
+    .journey .steps li { border-top: 3px solid var(--orange); padding-top: 22px; }
+    .journey .steps li::before { display: none; }
+    .step-label {
+      display: block; font-family: var(--font-head); font-weight: 800; font-size: 0.8rem;
+      letter-spacing: 0.12em; text-transform: uppercase; color: var(--orange); margin-bottom: 10px;
+    }
+    .step-date { margin-top: 14px !important; font-size: 0.92rem !important; }
+
+    /* Samtalen: citat under texten */
+    .statement .quote--inline {
+      max-width: 640px; margin: 44px auto 0; text-align: left;
+      border-left: 2px solid var(--rosa) !important; padding: 2px 0 2px 26px !important;
+    }
+    .statement .quote--inline p { font-size: 1.1rem; margin: 0 0 8px; color: var(--dark); }
+    .statement .quote--inline cite { color: var(--text-accent) !important; display: block; }
+
+    /* Bilder */
+    .banner-img { width: 100%; height: 100%; object-fit: cover; object-position: center 72%; display: block; }
+    .resan-intro { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: center; margin-bottom: 56px; }
+    .resan-photo { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; display: block; border-radius: 4px; box-shadow: 18px 18px 0 var(--orange); }
+
+    #anmalan .section-lead { margin-bottom: 40px; }
+    .closing .hero-note a { color: inherit; }
+
+    @media (max-width: 960px) {
+      .hero--product h1 { font-size: 2.6rem; }
+      .questions { grid-template-columns: 1fr; gap: 28px; }
+      .questions li { font-size: 1.35rem; }
+      .resan-intro { grid-template-columns: 1fr; gap: 32px; margin-bottom: 48px; }
+      .resan-photo { max-width: calc(100% - 18px); }
+    }
+  </style>
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+
+  <!-- ===== Inledning ===== -->
+  <header class="hero hero--product">
+    <nav class="wrap nav nav--logo">
+      <a class="logo" href="index.html">Virya <span>Coaching</span></a>
+    </nav>
+    <div class="wrap">
+      <div class="hero-inner">
+        <p class="kicker">Nyårsreflektion</p>
+        <!-- Byt årtal här inför varje ny omgång -->
+        <h1>Hur går du in i 2027?</h1>
+        <p class="hero-sub">En resa i fyra steg, från året som gått till året du längtar efter.</p>
+        <p class="lead">Välkommen till en transformerande resa där vi under fyra veckor utforskar året som gått, drar kraftfulla lärdomar och sätter en inspirerande riktning för 2027.</p>
+        <div class="hero-actions">
+          <a class="btn btn--primary" href="#anmalan">Jag vill vara med</a>
+        </div>
+        <p class="hero-note">4 träffar online · 60 minuter · januari 2027</p>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===== Bild under toppen ===== -->
+    <div class="banner-placeholder"><img src="img/nyar-solnedgang-hav.jpg" alt="Solnedgång över havet, med månen på en kvällshimmel i orange och blått" class="banner-img"></div>
+
+    <!-- ===== Citat + Vad du kan förvänta dig (som i PDF:en) ===== -->
+    <section id="med-dig" class="section expect">
+      <div class="wrap expect-grid">
+        <div class="loop-quote">
+          <svg class="loop-quote__line" viewBox="0 0 520 360" preserveAspectRatio="none" aria-hidden="true"><path d="M330 22 C 200 4, 60 40, 24 150 C -8 250, 120 340, 290 336 C 440 332, 512 250, 500 160 C 488 70, 400 24, 270 26 C 190 28, 130 40, 96 58" fill="none" stroke="#FF914D" stroke-width="2.5" stroke-linecap="round"/></svg>
+          <p>Genom reflekterande frågor, kreativa övningar och meningsfulla samtal får du utrymme att landa, växa och våga drömma stort.</p>
+        </div>
+        <div class="expect-list">
+          <h2>Vad du kan förvänta dig</h2>
+          <ul class="checklist">
+            <li>Guidad reflektion över året som varit</li>
+            <li>Identifiering av energigivare och energitjuvar</li>
+            <li>Fördjupade insikter om styrkor och lärdomar</li>
+            <li>En tydlig vision och konkreta mål för 2027</li>
+            <li>Praktiska verktyg för att omsätta dina mål i vardagen</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Steg för steg (som i PDF:en) ===== -->
+    <section id="steg-for-steg" class="section steg">
+      <div class="wrap">
+        <div class="steg-head">
+          <h2>Steg för steg</h2>
+          <svg class="steg-arrow" viewBox="0 0 80 110" aria-hidden="true"><path d="M58 6 C 50 26, 34 34, 26 30 C 16 24, 26 8, 38 16 C 52 26, 44 60, 30 96 M 18 82 L 30 98 L 44 86" fill="none" stroke="#FF914D" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <div class="steg-cards">
+          <div class="steg-card">
+            <h3>Gemensamma träffar</h3>
+            <p>Vi ses en gång i veckan i en trygg och inspirerande miljö där varje tillfälle har ett unikt tema.</p>
+          </div>
+          <div class="steg-card">
+            <h3>Reflektion och uppgifter</h3>
+            <p>Mellan träffarna får du reflektionsövningar och uppgifter för att fördjupa processen.</p>
+          </div>
+          <div class="steg-card">
+            <h3>Från vision till handling</h3>
+            <p>I vecka 4 har du en plan för dagliga rutiner och beteenden som tar dig närmare din vision.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== För vem (som PDF-sida 5) ===== -->
+    <section id="for-vem" class="section for-vem">
+      <div class="wrap">
+        <p class="kicker kicker--dark">För vem?</p>
+        <p class="for-vem__text">Den här är för dig som vill skapa en medveten övergång och start på det nya året, oavsett om du står inför stora förändringar eller bara vill få mer klarhet och riktning!</p>
+      </div>
+    </section>
+
+    <!-- ===== Citat ===== -->
+    <div class="quote-band quote-band--light">
+      <div class="wrap">
+        <blockquote class="quote quote--single">
+          <p>”Det känns klarare och mer överkomligt.”</p>
+          <cite>– Deltagare 2026, om skillnaden före och efter</cite>
+        </blockquote>
+      </div>
+    </div>
+
+    <!-- ===== Resan (som PDF-sida 6) ===== -->
+    <section id="resan" class="section cirkel">
+      <div class="wrap cirkel-grid">
+        <div class="cirkel-col">
+          <div class="cirkel-intro">
+            <h2>En fyraveckors resa i cirkel</h2>
+            <p class="section-lead">Vi möts online under fyra veckor. Varje vecka har sitt eget tema och bygger varsamt vidare på den förra, så att insikter hinner landa, mogna och integreras i vardagen.</p>
+          </div>
+          <div class="vecka v1">
+            <h3>Vecka 1 – Året som gått: reflektion &amp; tacksamhet</h3>
+            <p><span class="placeholder-text">[datum och tid]</span> Vi öppnar cirkeln, blickar tillbaka och hedrar det som varit. Förberedelsefrågor skickas ut innan.</p>
+          </div>
+          <div class="vecka v2">
+            <h3>Vecka 2 – Insikter &amp; lärdomar</h3>
+            <p><span class="placeholder-text">[datum och tid]</span> Vi lyssnar in vad året lärt oss och fördjupar förståelsen för våra mönster och gåvor.</p>
+          </div>
+        </div>
+        <div class="cirkel-col">
+          <div class="loop-quote cirkel-question">
+            <svg class="loop-quote__line" viewBox="0 0 520 360" preserveAspectRatio="none" aria-hidden="true"><path d="M330 22 C 200 4, 60 40, 24 150 C -8 250, 120 340, 290 336 C 440 332, 512 250, 500 160 C 488 70, 400 24, 270 26 C 190 28, 130 40, 96 58" fill="none" stroke="#FF914D" stroke-width="2.5" stroke-linecap="round"/></svg>
+            <!-- Byt årtal här inför varje ny omgång -->
+            <p>Är du redo att göra 2027 till ditt mest meningsfulla år hittills?</p>
+          </div>
+          <div class="vecka v3">
+            <h3>Vecka 3 – Visioner &amp; drömmar</h3>
+            <p><span class="placeholder-text">[datum och tid]</span> Här får framtiden ta form. Vi öppnar upp för det som vill skapas och längtar efter att levas.</p>
+          </div>
+          <div class="vecka v4">
+            <h3>Vecka 4 – Från vision till handling</h3>
+            <p><span class="placeholder-text">[datum och tid]</span> Vi förankrar visionerna i konkreta steg, integrerar processen och rundar av cirkeln tillsammans.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Jag som guidar dig (text och upplägg från PDF:en) ===== -->
+    <section id="om-funda" class="section about-section">
+      <div class="wrap">
+        <h2 class="guide-title">Jag som guidar dig</h2>
+        <div class="about-split">
+          <div class="about-text">
+            <p class="about-name">Funda Denizhan</p>
+            <p class="section-lead">Varje år skapar jag en personlig plan som utgår från hjärtat lika mycket som från huvudet. Jag sätter intentioner, lyssnar in riktningen jag vill röra mig i och förankrar hur jag vill leva mina dagar, vilka steg som vill tas och vilket inre tillstånd jag vill vila i under resan. Den processen har genom åren lett till många fina och meningsfulla resultat.</p>
+            <p class="section-lead">Nu bjuder jag in dig att göra den här processen tillsammans med andra. I det gemensamma fältet tror jag att vi kan stärka varandra, spegla vår visdom och tillsammans skapa mer klarhet, mening och livskraft – både i det yttre och i det inre.</p>
+            <p class="section-lead">Jag är chef, ledare och coach med 20 års erfarenhet av att utveckla organisationer och människor. I min coaching arbetar jag integrerat med kropp och sinne.</p>
+            <a class="text-link more-link" href="index.html#om">Mer om mig →</a>
+          </div>
+          <div class="about-photo">
+            <img src="img/nyar-funda-klippa.jpg" alt="Funda Denizhan sitter på en klippa i skärgården och ler" style="object-position: center 30%;">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Anmälan ===== -->
+    <section id="anmalan" class="section">
+      <div class="wrap">
+        <p class="kicker kicker--dark">Anmälan</p>
+        <h2>Känns det rätt?</h2>
+        <!-- Fyll i datum och tider för året här -->
+        <p class="section-lead">Vi ses online fyra gånger, 60 minuter per gång: <span class="placeholder-text">[datum och tider för 2027]</span></p>
+        <ol class="steps steps--3">
+          <li>
+            <h3>Kolla datumen</h3>
+            <p>Kolla att datumen passar dig. Om de inte gör det, hör av dig så ser jag om det går att anpassa.</p>
+          </li>
+          <li>
+            <h3>Anmäl dig och betala</h3>
+            <!-- Länken öppnar ett färdigt anmälningsmejl (ämne + rader att fylla i) -->
+            <p>Mejla din anmälan till <a href="mailto:viryacoachingfunda@gmail.com?subject=Anm%C3%A4lan%20Ny%C3%A5rsreflektion%202027&amp;body=Hej%20Funda%21%0D%0A%0D%0AJag%20vill%20anm%C3%A4la%20mig%20till%20Ny%C3%A5rsreflektion%202027.%0D%0A%0D%0ANamn%3A%0D%0AE-post%3A%0D%0ATelefon%3A%0D%0A%0D%0AG%C3%A5r%20du%20med%20en%20v%C3%A4n%3F%20Fyll%20i%20din%20v%C3%A4ns%20uppgifter%20h%C3%A4r%3A%0D%0AV%C3%A4nnens%20namn%3A%0D%0AV%C3%A4nnens%20e-post%3A%0D%0AV%C3%A4nnens%20telefon%3A%0D%0A%0D%0AJag%20har%20swishat%20599%20kr%20%281%20001%20kr%20f%C3%B6r%20tv%C3%A5%29%20till%20079-356%2010%2040%2C%20m%C3%A4rkt%20%22Coaching%202027%22.%0D%0A">viryacoachingfunda@gmail.com</a>. Skriv ditt namn, din e-post och ditt telefonnummer. Går du med en vän? Skriv med din väns namn, e-post och telefonnummer också. Swisha samtidigt 599&nbsp;kr (1&nbsp;001&nbsp;kr för två) till <span style="white-space: nowrap;">079-356 10 40</span> och märk betalningen ”Coaching 2027”.</p>
+          </li>
+          <li>
+            <h3>Välkommen in</h3>
+            <p>Jag lägger till dig i vår gemensamma grupp och bjuder in dig till träffarna. Du får också reflektionsfrågor inför första träffen.</p>
+          </li>
+        </ol>
+        <div class="price-box">
+          <p><strong>Pris:</strong> 599 kr för hela resan.</p>
+          <p><strong>Gå resan med en vän:</strong> anmäler ni er tillsammans betalar ni 1 001 kr för två.</p>
+          <p>Coaching är godkänt som friskvård. Kvitto utfärdas vid behov.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Röster från tidigare år ===== -->
+    <section id="klienter" class="section section--dark">
+      <div class="wrap">
+        <p class="kicker">Röster från tidigare år</p>
+        <h2 class="h2--light">Det här säger deltagarna</h2>
+        <div class="quotes quotes--3">
+          <blockquote class="quote">
+            <p>”Jag har börjat skriva morgon och kväll och satt upp mina delmål i sovrummet, som en påminnelse om riktningen och om de små dagliga stegen mot att bli den människa jag vill vara.”</p>
+            <cite>– Deltagare 2026</cite>
+          </blockquote>
+          <blockquote class="quote">
+            <p>”Jag blev mer medveten om vad jag själv tycker är viktigt, och fastnar inte lika lätt i andras förväntningar. Big Five-övningen gav mig bra insikter.”</p>
+            <cite>– Deltagare 2026</cite>
+          </blockquote>
+          <blockquote class="quote">
+            <p>”Jag såg mönster i mitt beteende som stod i vägen för bättre relationer. Oklara mål och känslor gick att bena ut till något som går att uppfylla, även om det tar tid.”</p>
+            <cite>– Deltagare 2026</cite>
+          </blockquote>
+          <blockquote class="quote">
+            <p>”Det gav ett perspektiv på ens egen tillvaro och ledde till samtal man annars sällan har.”</p>
+            <cite>– Deltagare 2026</cite>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Avslutning ===== -->
+    <section id="kontakt" class="section closing">
+      <div class="wrap">
+        <h2>Låt 2027 bli året då du inte bara drömmer om förändring – utan skapar den</h2>
+        <p class="closing__text">Har du frågor innan du anmäler dig? Skriv till mig, så svarar jag.</p>
+        <div class="hero-actions closing__actions">
+          <a class="btn btn--primary btn--large" href="mailto:viryacoachingfunda@gmail.com?subject=Nyårsreflektion%202027">Skicka ett meddelande</a>
+        </div>
+        <p class="hero-note"><a href="mailto:viryacoachingfunda@gmail.com">viryacoachingfunda@gmail.com</a> · 079-356 10 40</p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer footer--simple footer--product footer--orange">
+    <div class="wrap">
+      <p class="footer-company">Virya Coaching AB</p>
+      <p class="footer-product">Nyårsreflektion</p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var els = document.querySelectorAll('main section > .wrap, .quote-band .wrap');
+      if (!('IntersectionObserver' in window)) return;
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+          if (e.isIntersecting) { e.target.classList.add('is-visible'); io.unobserve(e.target); }
+        });
+      }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+      els.forEach(function (el) { el.classList.add('reveal'); io.observe(el); });
+    })();
+  </script>
+</body>
+</html>

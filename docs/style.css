@@ -646,7 +646,7 @@ ul.clients li { color: var(--dark); border-color: #f0cdb3; background: #fffdf8; 
 }
 .offer:nth-child(2) { border-left-color: var(--rosa); }
 .offer:nth-child(3) { border-left-color: var(--plum); }
-.offer h3 { font-family: var(--font-head); font-size: 1.2rem; margin: 0 0 14px; }
+.offer h3 { font-family: var(--font-head); font-size: 1.05rem; margin: 0 0 14px; white-space: nowrap; }
 .offer p { color: var(--dark); margin: 0 0 14px; }
 .offer p.card-sub { margin: 20px 0 10px; }
 

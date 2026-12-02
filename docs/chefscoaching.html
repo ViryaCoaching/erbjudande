@@ -161,6 +161,13 @@
     #klienter .quote p { font-size: 1.05rem; color: rgba(249, 237, 233, 0.88); }
     #klienter .quote cite { color: var(--on-plum); }
 
+    /* ===== Vanliga frågor ===== */
+    .faq { max-width: 760px; display: flex; flex-direction: column; gap: 0; }
+    .faq details { border-bottom: 1px solid #e3d6c0; padding: 20px 0; }
+    .faq details:first-child { border-top: 1px solid #e3d6c0; }
+    .faq summary { font-family: var(--font-head); font-weight: 700; cursor: pointer; font-size: 1.05rem; }
+    .faq details p { margin: 12px 0 0; color: var(--muted); }
+
     /* ===== Avslutning ===== */
     .closing { background: var(--beige); text-align: center; padding: 104px 0 88px; }
     .closing h2 { font-size: 2.6rem; margin: 0 auto 24px; }
@@ -231,8 +238,9 @@
     <div class="wrap hero-inner">
       <p class="kicker">För chefer och ledare</p>
       <h1>Chefscoaching</h1>
-      <p class="hero-sub">Led med energi och lugn</p>
-      <p class="lead">Att vara chef är ofta inspirerande, men också ensamt och bitvis slitigt. Du förväntas ha koll på allt, leverera resultat och samtidigt finnas där för dina medarbetare. <strong>Men vem finns där för dig?</strong></p>
+      <p class="hero-sub">För dig som vill leda tydligare och mer hållbart</p>
+      <p class="lead">Som chef behöver du ofta fatta beslut, hantera motstridiga behov och finnas där för andra – även när du själv har mycket att bära. Det kan vara svårt att få perspektiv på sin egen situation när du samtidigt ska leda den.</p>
+      <p class="lead">I chefscoachingen får du ett konfidentiellt rum där du kan tänka högt, pröva idéer och undersöka hur du vill leda. Vi utgår från din verklighet och arbetar med det som är viktigt för dig just nu.</p>
       <div class="actions">
         <a class="btn btn--primary" href="mailto:viryacoachingfunda@gmail.com?subject=Chefscoaching%20%E2%80%93%20kostnadsfritt%20samtal">Boka ett kostnadsfritt samtal</a>
       </div>
@@ -253,16 +261,17 @@
     <section id="kanner-du-igen-dig" class="section">
       <div class="wrap two-col">
         <div>
-          <h2>Frågor du kanske bär på</h2>
+          <h2>Frågor vi kan arbeta med</h2>
         </div>
         <div>
           <ul class="question-lines">
-            <li>Hur leder jag när trycket är som högst?</li>
-            <li>Hur tar jag det svåra samtalet?</li>
-            <li>Hur skapar jag mer engagemang i mitt team?</li>
-            <li>Hur vill jag egentligen leda – och från vilken plats?</li>
+            <li>Hur vill jag utvecklas i min roll som chef?</li>
+            <li>Hur kan jag använda mina styrkor ännu bättre?</li>
+            <li>Hur skapar jag goda förutsättningar för mitt team?</li>
+            <li>Hur vill jag agera i en situation som kräver eftertanke?</li>
+            <li>Hur får jag perspektiv på mina prioriteringar och vägval?</li>
           </ul>
-          <p class="punch">Här får du ett rum där du kan tänka högt, utan filter.</p>
+          <p class="punch">Här får du möjlighet att tänka högt och undersöka sådant som kan vara svårt att se när du står mitt i vardagen.</p>
         </div>
       </div>
     </section>
@@ -280,27 +289,24 @@
     <!-- ===== Det här arbetar vi med ===== -->
     <section id="sa-arbetar-vi" class="section">
       <div class="wrap">
-        <p class="kicker">Din personliga tränare på jobbet</p>
-        <h2>Tre områden för ett vassare ledarskap</h2>
-        <p class="section-lead">Ett oberoende rum för att pröva idéer, utmana dina egna sanningar och växa. Coachingen är målstyrd och utgår från din verklighet. Du får praktiska verktyg att använda direkt, och enkla övningar för kroppen så att du kan leda med lugn även under press.</p>
+        <h2>Ett kvalificerat bollplank för ditt ledarskap</h2>
+        <p class="section-lead">Coachingen ger dig möjlighet att stanna upp, sortera komplexa situationer och pröva olika perspektiv. Vi arbetar med det som är relevant för dig – från din egen utveckling till relationer, prioriteringar och teamets fortsatta utveckling.</p>
+        <p class="kicker" style="margin-top: 40px;">Tre perspektiv på ditt ledarskap</p>
         <ul class="model">
           <li>
             <span class="model-word">Ditt inre fundament</span>
-            <p>Ledarskap börjar i kontakt med dig själv. Vi tydliggör dina värderingar och hur du vill leda och uppfattas. Med andning och närvaro lugnar du nervsystemet och behåller skärpan när det stormar.</p>
-            <p class="model-outcome">Du har energi kvar även när arbetsdagen är slut.</p>
+            <p>Vi utforskar vilka värderingar, styrkor och förhållningssätt du vill bygga ditt ledarskap på. Du får syn på vad som hjälper dig att vara tydlig, närvarande och konsekvent – även när förutsättningarna förändras.</p>
           </li>
           <li>
             <span class="model-word">Strategisk sparring</span>
-            <p>Vad vill du utveckla, och vad känns svårt i dag? Vi utforskar dina styrkor och hittar det som stjäl din energi, så att ditt ledarskap blir naturligt i stället för forcerat.</p>
-            <p class="model-outcome">Du sätter riktning, håller fokus och vet hur du använder dina styrkor.</p>
+            <p>Du får ett oberoende bollplank för frågor, idéer och vägval i din roll. Vi kan undersöka olika perspektiv, pröva antaganden och tydliggöra vad som är viktigt i en viss situation.</p>
           </li>
           <li>
             <span class="model-word">Få andra att växa</span>
-            <p>Vi arbetar med vardagens dynamik, från svåra samtal till konsten att inspirera. Målet är ett team som tar ansvar och levererar för att de vill, inte för att de måste.</p>
-            <p class="model-outcome">Du vågar visa sårbarhet och skapar äkta engagemang.</p>
+            <p>Vi utforskar hur du kan skapa goda förutsättningar för andra att ta ansvar, utvecklas och bidra. Det kan handla om förväntningar, återkoppling, delegering, motivation eller hur du vill vara som ledare i vardagen.</p>
           </li>
         </ul>
-        <p class="note">Det här är inget flum. Vi jobbar med dina verkliga utmaningar och testar nya vägar direkt i din arbetsdag.</p>
+        <p class="note">Vi utgår från din verklighet och anpassar coachingen efter det du vill utveckla just nu. När det är relevant väver jag också in enkla verktyg för andning, närvaro och återhämtning.</p>
       </div>
     </section>
 
@@ -309,16 +315,17 @@
       <div class="wrap">
         <div class="about-split">
           <div>
-            <p class="kicker">Varför jobba med mig?</p>
-            <h2>Jag vet hur det är att sitta i din stol</h2>
-            <p class="section-lead">Efter 20 år i olika ledarroller har jag varit med om det mesta: budgetar som ska hållas, team som ska motiveras och beslut som skaver även efter arbetsdagens slut.</p>
-            <p class="section-lead">De skarpaste besluten fattas när du har tillgång till hela din kapacitet, inte bara din stressrespons. Därför kombinerar jag affärsfokus med praktisk träning i vardagen.</p>
+            <p class="kicker">Varför arbeta med mig?</p>
+            <h2>Jag har själv arbetat i ledande roller</h2>
+            <p class="section-lead">Jag har över 20 års erfarenhet av ledarskap inom IT- och konsultbranschen och har bland annat varit vd, konsultchef och Head of People &amp; Culture på Valtech, MUM Experience och inUse.</p>
+            <p class="section-lead">Jag vet hur många perspektiv en chef behöver hålla samtidigt – affären, medarbetarna, teamets utveckling och den egna hållbarheten.</p>
+            <p class="section-lead">Som ICF-coach bidrar jag med struktur och ett professionellt förhållningssätt. Min bakgrund inom kognitionsvetenskap och yoga ger mig dessutom verktyg för att arbeta med fokus, återhämtning och kroppens signaler när det är relevant för din situation.</p>
             <ul class="pillars">
-              <li><strong>Erfarenhet</strong>20 år som ledare. Jag delar med mig av det jag lärt mig och kombinerar det med beprövade metoder.</li>
-              <li><strong>Kvalitet</strong>Som ICF-coach arbetar jag professionellt och lägger lika stor vikt vid framsteg som vid reflektion.</li>
-              <li><strong>Helhet</strong>Som yogalärare med fokus på nervsystemet ger jag dig verktyg för energi och återhämtning, något som vanligt ledarstöd ofta missar.</li>
+              <li><strong>Erfarenhet</strong>Över 20 år i ledande roller inom IT- och konsultbranschen.</li>
+              <li><strong>Struktur</strong>Coachingen har tydliga mål och utgår från dina verkliga situationer.</li>
+              <li><strong>Bredd</strong>Jag kombinerar erfarenhet av ledarskap med kunskap om hjärnan, kroppen och hur vi påverkas av belastning över tid.</li>
             </ul>
-            <a class="text-link" href="https://www.linkedin.com/in/fundadenizhan/">Funda på LinkedIn →</a>
+            <a class="text-link" href="https://www.linkedin.com/in/fundadenizhan/">Vill du se mer av min bakgrund och mina tidigare roller? Besök mig på LinkedIn →</a>
           </div>
           <div class="about-photo">
             <img src="img/funda-denizhan-staende-webb.jpg" alt="Funda Denizhan, ledarcoach och yogalärare">
@@ -336,36 +343,49 @@
     <!-- ===== Upplägg ===== -->
     <section id="upplagg" class="section">
       <div class="wrap">
-        <p class="kicker">Så kan vi jobba ihop</p>
-        <h2>Två upplägg, utifrån var du står i dag</h2>
-        <p class="section-lead">Vi samarbetar i 3–9 månader och utgår helt från din vardag, dina ambitioner och vad du behöver just nu.</p>
+        <p class="kicker">Så kan vi arbeta tillsammans</p>
+        <h2>Två upplägg utifrån var du befinner dig</h2>
+        <p class="section-lead">Vi samarbetar under tre till nio månader och utgår från din vardag, dina mål och det du behöver utveckla.</p>
         <div class="offer-grid">
           <article class="offer">
             <span class="offer-tag">3–6 månader</span>
             <h3>Fokus</h3>
-            <p class="for">För dig som vill vässa ditt personliga ledarskap.</p>
-            <p>Vi stärker din roll och din förmåga att leda. Du får en tydligare bild av din ledarstil, konkreta mål och en struktur som fungerar i vardagen.</p>
-            <p class="includes"><strong>Innehåll:</strong> 6 coachsamtal, kartläggning av dina värderingar och verktyg för mental skärpa, återhämtning och stresshantering.</p>
+            <p class="for">För dig som vill utveckla ditt personliga ledarskap och få stöd i aktuella frågor och vägval.</p>
+            <p>Vi arbetar med din ledarstil, dina prioriteringar och de perspektiv som är mest relevanta för dig just nu.</p>
+            <p class="includes"><strong>Innehåll:</strong></p>
+            <ul style="margin: 0; padding-left: 18px; color: var(--muted); font-size: 0.98rem;">
+              <li>6 coachsamtal</li>
+              <li>Kartläggning av värderingar och mål</li>
+              <li>Verktyg för fokus, återhämtning och självledarskap</li>
+              <li>Övningar kopplade till din arbetsvardag</li>
+            </ul>
           </article>
           <article class="offer">
             <span class="offer-tag">6–9 månader</span>
             <h3>Förflyttning</h3>
-            <p class="for">För dig som vill skapa en verklig förflyttning för både dig själv och ditt team.</p>
-            <p>Jag finns med som ett aktivt stöd vid strategiska beslut och utmaningar längs vägen, från svåra samtal till konsten att inspirera.</p>
-            <p class="includes"><strong>Innehåll:</strong> 12 coachsamtal, extra stöd vid särskilda händelser som beslut och förändringar, och fokus på långsiktig effekt på kulturen.</p>
+            <p class="for">För dig som vill arbeta mer långsiktigt med ditt ledarskap och hur du påverkar teamets utveckling.</p>
+            <p>Jag finns med som ett återkommande stöd när du hanterar strategiska vägval, förändringar och situationer som kräver särskild eftertanke.</p>
+            <p class="includes"><strong>Innehåll:</strong></p>
+            <ul style="margin: 0; padding-left: 18px; color: var(--muted); font-size: 0.98rem;">
+              <li>12 coachsamtal</li>
+              <li>Stöd vid särskilda situationer, till exempel förändringar och viktiga beslut</li>
+              <li>Uppföljning av mål och utveckling</li>
+              <li>Fokus på hur nya arbetssätt kan bli en del av vardagen</li>
+            </ul>
           </article>
         </div>
 
+        <h3 style="margin: 56px 0 0;">Uppläggets fyra delar</h3>
         <ol class="flow">
-          <li><h3>Uppstart och målbild</h3><p>Vi ringar in var du står och sätter en konkret plan för vad du vill ha uppnått.</p></li>
-          <li><h3>Coachning i vardagen</h3><p>Regelbundna träffar där vi löser dina faktiska utmaningar och bygger nya vanor.</p></li>
-          <li><h3>Avstämning halvvägs</h3><p>Är vi på rätt kurs? Vi justerar så att du får ut mesta möjliga av resten av tiden.</p></li>
-          <li><h3>Resultat och vägen framåt</h3><p>Vi summerar framstegen och ser till att de nya vanorna håller även efteråt.</p></li>
+          <li><h3>Uppstart och målbild</h3><p>Vi ringar in var du står och vad du vill utveckla.</p></li>
+          <li><h3>Coaching i vardagen</h3><p>Vi ses regelbundet och arbetar med dina frågor, perspektiv och aktuella situationer.</p></li>
+          <li><h3>Avstämning halvvägs</h3><p>Vi följer upp arbetet och justerar fokus om dina behov förändras.</p></li>
+          <li><h3>Resultat och vägen framåt</h3><p>Vi summerar arbetet och identifierar vad du vill ta med dig vidare.</p></li>
         </ol>
 
         <div class="price-box">
           <p><strong>Pris:</strong> <span class="placeholder-text">[X kr för Fokus / X kr för Förflyttning]</span></p>
-          <p>Sessionerna hålls online eller på plats i Stockholm. Coachingen kan ofta bekostas av arbetsgivaren som kompetensutveckling.</p>
+          <p>Sessionerna hålls online eller på plats i Stockholm. Om din arbetsgivare finansierar coachingen kan upplägget anpassas efter organisationens rutiner.</p>
         </div>
       </div>
     </section>
@@ -374,16 +394,35 @@
     <section id="klienter" class="section">
       <div class="wrap">
         <p class="kicker">Kundröster</p>
-        <h2>Vad de jag har jobbat med säger</h2>
+        <h2>Röster från klienter</h2>
         <div class="quotes">
           <blockquote class="quote">
             <p>”Det bästa du gav mig var din tro på mig, och att du såg något som jag inte själv såg och kunde putta mig i rätt riktning. Det kommer alltid finnas kvar hos mig.”</p>
             <cite>– Jens Wedin, Seventy One Consulting</cite>
           </blockquote>
           <blockquote class="quote">
-            <p>”Du lyssnar, du frågar, du utmanar när jag har sidor att förbättra, du vägleder när jag känner mig vilsen och du uppmuntrar när jag gjort bra saker. Jag känner ett väldigt stort förtroende för dig.”</p>
-            <cite>– Nic, 31 år</cite>
+            <p>”Det här har varit mer värdefullt än något annat i mitt liv. Jag mår bättre än jag gjort på länge och gör mer medvetna val över var jag lägger min energi.”</p>
+            <cite>– Maria, 52 år</cite>
           </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Vanliga frågor ===== -->
+    <section id="fragor" class="section">
+      <div class="wrap two-col">
+        <div>
+          <h2>Vanliga frågor</h2>
+        </div>
+        <div class="faq">
+          <details>
+            <summary>Vad får min arbetsgivare veta?</summary>
+            <p>Coachingen är konfidentiell. Jag delar inte innehållet i våra samtal eller personliga reflektioner med din arbetsgivare. Om coachingen finansieras av organisationen kan vi komma överens om övergripande mål och upplägg, men det du tar upp i samtalen stannar mellan oss.</p>
+          </details>
+          <details>
+            <summary>Måste jag veta exakt vad jag vill utveckla?</summary>
+            <p>Nej. Det räcker att du ser ett behov av att stanna upp, tänka igenom din situation eller få perspektiv på en fråga. Vi formulerar fokus tillsammans.</p>
+          </details>
         </div>
       </div>
     </section>
@@ -391,13 +430,12 @@
     <!-- ===== Avslutning ===== -->
     <section id="boka" class="section closing">
       <div class="wrap">
-        <h2>Redo att leda med energi och lugn?</h2>
-        <p class="closing__text">Tänk dig att du om ett halvår leder från lugn i stället för stress, tar de svåra samtalen med trygghet och har ett team som levererar för att de vill.</p>
-        <p class="closing__text">Det börjar med ett kostnadsfritt samtal, helt utan förpliktelser.</p>
+        <h2>Vill du undersöka om chefscoaching passar dig?</h2>
+        <p class="closing__text">I ett kostnadsfritt samtal berättar du kort om din situation och vad du vill utveckla. Jag beskriver hur jag arbetar, och du får sedan avgöra om det känns relevant för dig.</p>
         <div class="actions">
-          <a class="btn btn--primary btn--large" href="mailto:viryacoachingfunda@gmail.com?subject=Chefscoaching%20%E2%80%93%20kostnadsfritt%20samtal">Boka ditt kostnadsfria samtal</a>
+          <a class="btn btn--primary btn--large" href="mailto:viryacoachingfunda@gmail.com?subject=Chefscoaching%20%E2%80%93%20kostnadsfritt%20samtal">Boka ett kostnadsfritt samtal</a>
         </div>
-        <p class="hero-note">Eller ring 079-356 10 40. Jag svarar oftast inom 24 timmar på vardagar.</p>
+        <p class="hero-note">Eller ring 079-356 10 40. Jag svarar vanligtvis inom 24 timmar på vardagar.</p>
         <p class="crosslink">Söker du coaching för livet i stort? <a href="coaching.html">Läs om coaching →</a></p>
       </div>
     </section>
