@@ -801,6 +801,9 @@ ul.clients li { color: var(--dark); border-color: #f0cdb3; background: #fffdf8; 
     .price-box p { margin: 0 0 8px; }
     .price-box p:last-child { margin: 0; color: var(--muted); }
     .placeholder-text { background: rgba(255, 145, 77, 0.18); padding: 0 6px; border-radius: 3px; }
+    .week-date { font-family: "Montserrat", sans-serif; font-weight: 700; color: #D9601C; font-size: 0.95rem; }
+    .date-list { list-style: none; padding: 0; margin: 0 0 32px; display: grid; gap: 6px; font-size: 1.05rem; }
+    .date-list strong { font-family: "Montserrat", sans-serif; color: #D9601C; display: inline-block; min-width: 7.5em; }
 
     .cta-band { padding: 88px 0; }
     .cta-band .small { margin-top: 14px; font-size: 0.92rem; opacity: 0.8; }
@@ -1259,11 +1262,11 @@ ul.clients li { color: var(--dark); border-color: #f0cdb3; background: #fffdf8; 
           </div>
           <div class="vecka v1">
             <h3>Vecka 1 – Året som gått: reflektion &amp; tacksamhet</h3>
-            <p><span class="placeholder-text">[datum och tid]</span> Vi öppnar cirkeln, blickar tillbaka och hedrar det som varit. Förberedelsefrågor skickas ut innan.</p>
+            <p><strong class="week-date">Fredag 1 januari, kl. 16.00–17.00</strong><br>Vi öppnar cirkeln, blickar tillbaka och hedrar det som varit. Förberedelsefrågor skickas ut innan.</p>
           </div>
           <div class="vecka v2">
             <h3>Vecka 2 – Insikter &amp; lärdomar</h3>
-            <p><span class="placeholder-text">[datum och tid]</span> Vi lyssnar in vad året lärt oss och fördjupar förståelsen för våra mönster och gåvor.</p>
+            <p><strong class="week-date">Fredag 8 januari, kl. 11.45–12.45</strong><br>Vi lyssnar in vad året lärt oss och fördjupar förståelsen för våra mönster och gåvor.</p>
           </div>
         </div>
         <div class="cirkel-col">
@@ -1274,11 +1277,11 @@ ul.clients li { color: var(--dark); border-color: #f0cdb3; background: #fffdf8; 
           </div>
           <div class="vecka v3">
             <h3>Vecka 3 – Visioner &amp; drömmar</h3>
-            <p><span class="placeholder-text">[datum och tid]</span> Här får framtiden ta form. Vi öppnar upp för det som vill skapas och längtar efter att levas.</p>
+            <p><strong class="week-date">Fredag 15 januari, kl. 11.45–12.45</strong><br>Här får framtiden ta form. Vi öppnar upp för det som vill skapas och längtar efter att levas.</p>
           </div>
           <div class="vecka v4">
             <h3>Vecka 4 – Från vision till handling</h3>
-            <p><span class="placeholder-text">[datum och tid]</span> Vi förankrar visionerna i konkreta steg, integrerar processen och rundar av cirkeln tillsammans.</p>
+            <p><strong class="week-date">Fredag 22 januari, kl. 11.45–12.45</strong><br>Vi förankrar visionerna i konkreta steg, integrerar processen och rundar av cirkeln tillsammans.</p>
           </div>
         </div>
       </div>
@@ -1308,8 +1311,14 @@ ul.clients li { color: var(--dark); border-color: #f0cdb3; background: #fffdf8; 
       <div class="wrap">
         <p class="kicker kicker--dark">Anmälan</p>
         <h2>Känns det rätt?</h2>
-        <!-- Fyll i datum och tider för året här -->
-        <p class="section-lead">Vi ses online fyra gånger, 60 minuter per gång: <span class="placeholder-text">[datum och tider för 2027]</span></p>
+        <!-- Byt datum och tider inför varje år -->
+        <p class="section-lead">Vi ses online fyra fredagar i januari:</p>
+        <ul class="date-list">
+          <li><strong>1 januari</strong> kl. 16.00–17.00</li>
+          <li><strong>8 januari</strong> kl. 11.45–12.45</li>
+          <li><strong>15 januari</strong> kl. 11.45–12.45</li>
+          <li><strong>22 januari</strong> kl. 11.45–12.45</li>
+        </ul>
         <ol class="steps steps--3">
           <li>
             <h3>Kolla datumen</h3>
@@ -1318,7 +1327,7 @@ ul.clients li { color: var(--dark); border-color: #f0cdb3; background: #fffdf8; 
           <li>
             <h3>Anmäl dig och betala</h3>
             <!-- Länken öppnar ett färdigt anmälningsmejl (ämne + rader att fylla i) -->
-            <p>Mejla din anmälan till <a href="mailto:viryacoachingfunda@gmail.com?subject=Anm%C3%A4lan%20Ny%C3%A5rsreflektion%202027&amp;body=Hej%20Funda%21%0D%0A%0D%0AJag%20vill%20anm%C3%A4la%20mig%20till%20Ny%C3%A5rsreflektion%202027.%0D%0A%0D%0ANamn%3A%0D%0AE-post%3A%0D%0ATelefon%3A%0D%0A%0D%0AG%C3%A5r%20du%20med%20en%20v%C3%A4n%3F%20Fyll%20i%20din%20v%C3%A4ns%20uppgifter%20h%C3%A4r%3A%0D%0AV%C3%A4nnens%20namn%3A%0D%0AV%C3%A4nnens%20e-post%3A%0D%0AV%C3%A4nnens%20telefon%3A%0D%0A%0D%0AJag%20har%20swishat%20599%20kr%20%281%20001%20kr%20f%C3%B6r%20tv%C3%A5%29%20till%20079-356%2010%2040%2C%20m%C3%A4rkt%20%22Coaching%202027%22.%0D%0A">viryacoachingfunda@gmail.com</a>. Skriv ditt namn, din e-post och ditt telefonnummer. Går du med en vän? Skriv med din väns namn, e-post och telefonnummer också. Swisha samtidigt 599&nbsp;kr (1&nbsp;001&nbsp;kr för två) till <span style="white-space: nowrap;">079-356 10 40</span> och märk betalningen ”Coaching 2027”.</p>
+            <p>Mejla din anmälan till <a href="mailto:viryacoachingfunda@gmail.com?subject=Anm%C3%A4lan%20Ny%C3%A5rsreflektion%202027&amp;body=Hej%20Funda%21%0D%0A%0D%0AJag%20vill%20anm%C3%A4la%20mig%20till%20Ny%C3%A5rsreflektion%202027.%0D%0A%0D%0ANamn%3A%0D%0AE-post%3A%0D%0ATelefon%3A%0D%0A%0D%0AG%C3%A5r%20du%20med%20en%20v%C3%A4n%3F%20Fyll%20i%20din%20v%C3%A4ns%20uppgifter%20h%C3%A4r%3A%0D%0AV%C3%A4nnens%20namn%3A%0D%0AV%C3%A4nnens%20e-post%3A%0D%0AV%C3%A4nnens%20telefon%3A%0D%0A%0D%0AJag%20har%20swishat%20995%20kr%20%281%20695%20kr%20f%C3%B6r%20tv%C3%A5%29%20till%20079-356%2010%2040%2C%20m%C3%A4rkt%20%22Coaching%202027%22.%0D%0A">viryacoachingfunda@gmail.com</a>. Skriv ditt namn, din e-post och ditt telefonnummer. Går du med en vän? Skriv med din väns namn, e-post och telefonnummer också. Swisha samtidigt 995&nbsp;kr (1&nbsp;695&nbsp;kr för två) till <span style="white-space: nowrap;">079-356 10 40</span> och märk betalningen ”Coaching 2027”.</p>
           </li>
           <li>
             <h3>Välkommen in</h3>
@@ -1326,9 +1335,10 @@ ul.clients li { color: var(--dark); border-color: #f0cdb3; background: #fffdf8; 
           </li>
         </ol>
         <div class="price-box">
-          <p><strong>Pris:</strong> 599 kr för hela resan.</p>
-          <p><strong>Gå resan med en vän:</strong> anmäler ni er tillsammans betalar ni 1 001 kr för två.</p>
-          <p>Coaching är godkänt som friskvård. Kvitto utfärdas vid behov.</p>
+          <p><strong>Pris:</strong> 995 kr för hela resan.</p>
+          <p><strong>Gå resan med en vän:</strong> anmäler ni er tillsammans betalar ni 1 695 kr för två.</p>
+          <p><strong>Ge bort en plats i julklapp:</strong> skriv det i anmälan, så skickar jag ett presentkort som du kan ge bort.</p>
+          <p>Kvitto utfärdas vid behov.</p>
         </div>
       </div>
     </section>
