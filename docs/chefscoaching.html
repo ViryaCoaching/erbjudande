@@ -146,9 +146,12 @@
     }
     .flow h3 { font-size: 1.05rem; margin: 0 0 6px; }
     .flow p { margin: 0; color: var(--muted); font-size: 0.98rem; }
+    .price-list { margin: 0 0 16px; padding-left: 1.2em; }
+    .price-note { margin: 20px 0 0; padding-left: 30px; max-width: 760px; color: var(--muted); }
+    .price-list li { margin-bottom: 4px; }
     .price-box { margin-top: 48px; border-left: 2px solid var(--orange); padding: 4px 0 4px 28px; max-width: 760px; }
     .price-box p { margin: 0 0 8px; }
-    .price-box p:last-child { margin: 0; color: var(--muted); }
+    .price-box p:last-child { margin: 0; }
 
     /* ===== Kundröster – plommon, som på coachingsidan ===== */
     #klienter { background: var(--plum); color: var(--on-plum); }
@@ -374,9 +377,14 @@
         </ol>
 
         <div class="price-box">
-          <p><strong>Pris:</strong> Fokus från 12&nbsp;000&nbsp;kr, Förflyttning från 22&nbsp;000&nbsp;kr (exkl. moms). Du får en offert efter vårt första samtal, utifrån upplägg och antal sessioner.</p>
-          <p>Sessionerna hålls online eller på plats i Stockholm. Om din arbetsgivare finansierar coachingen kan upplägget anpassas efter organisationens rutiner.</p>
+          <p><strong>Pris</strong></p>
+          <ul class="price-list">
+            <li><strong>Fokus:</strong> från 12&nbsp;000&nbsp;kr exkl. moms</li>
+            <li><strong>Förflyttning:</strong> från 22&nbsp;000&nbsp;kr exkl. moms</li>
+          </ul>
+          <p>Efter vårt första samtal får du en offert anpassad efter dina mål, önskat upplägg och antal sessioner.</p>
         </div>
+        <p class="price-note">Sessionerna genomförs online eller på plats i Stockholm. Om din arbetsgivare finansierar coachingen kan upplägget anpassas efter organisationens rutiner och behov.</p>
       </div>
     </section>
 
