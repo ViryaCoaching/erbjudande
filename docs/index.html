@@ -42,7 +42,11 @@
     .hp-grid { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 64px; align-items: start; margin-top: 8px; }
     .hp-side { border-left: 2px solid var(--orange); padding-left: 32px; }
     .hp-side .card-sub { margin: 0 0 14px; }
-    .hp-side .note { margin-top: 28px; }
+    .hp-side .hp-extra { margin-top: 28px; }
+    .hp-side .module-list { margin: 0; }
+    .hp-side .module-list li { color: #F9EDE9; }
+    .hp-sub { color: #F9EDE9; font-size: 1.25rem; line-height: 1.5; max-width: 760px; margin: 0 0 36px; text-wrap: balance; }
+    .hp-ask { color: #F9EDE9; font-weight: 700; font-size: 1.12rem; margin: 28px 0 24px; }
     @media (max-width: 960px) {
       .hp-grid { grid-template-columns: 1fr; gap: 40px; }
     }
@@ -193,26 +197,31 @@
 
     <section id="hallbar-prestation" class="section">
       <div class="wrap">
-        <p class="kicker kicker--dark">Ett program för stresshantering för team</p>
-        <h2 class="hp-title">Hållbar prestation – stresshantering för team i AI:ns tid</h2>
+        <h2 class="hp-title">Hållbar prestation</h2>
+        <p class="hp-sub">Ett program i fyra moduler om stress, mentalt välbefinnande och hälsa på arbetsplatsen, för team och chefer i tjänstesektorn</p>
         <div class="hp-grid">
           <div>
-            <p class="section-lead">Möten, mejl, notiser och AI-verktyg som hela tiden skapar mer att göra. Hjärnan hinner inte varva ner, och fokus, tålamod och energi tar slut.</p>
-            <p class="section-lead">Hållbar prestation är ett interaktivt program för team och chefer i tjänstesektorn. Det bygger på forskning om stress och återhämtning, kognitiv ergonomi och mental träning, och ger konkreta verktyg för lugn och fokus – en vana i taget.</p>
-            <div class="hero-actions" style="margin-top: 32px;">
-              <a class="btn btn--primary" href="#kontakt">Boka ett samtal</a>
+            <p class="section-lead">Med ett nervsystem i balans blir det lättare att lösa problem, tänka kreativt och samarbeta. Programmet ger kunskap om vad stress är och hur den påverkar oss, och verktyg för att skapa välmående på jobbet.</p>
+            <p class="section-lead">Stress är inte bara individens ansvar. Därför arbetar vi på tre nivåer: individ, organisation och ledarskap.</p>
+            <p class="hp-ask">Vill ni skapa bättre förutsättningar för hälsa och hållbar prestation hos er?</p>
+            <div class="hero-actions">
+              <a class="btn btn--primary" href="#kontakt">Kontakta mig</a>
+              <a class="btn btn--ghost" href="hallbar-prestation.html">Läs mer om programmet</a>
             </div>
           </div>
           <div class="hp-side">
-            <p class="card-sub">Det här får ni</p>
+            <p class="card-sub">Fyra moduler</p>
+            <ol class="module-list">
+              <li>Stress och kroppen</li>
+              <li>Mentalt välbefinnande på jobbet</li>
+              <li>Tankar och beteenden</li>
+              <li>Verktyg och återhämtning</li>
+            </ol>
+            <p class="card-sub hp-extra">Fördjupning</p>
             <ul class="dash-list">
-              <li>Förståelse för hur stress påverkar hjärnan och kroppen</li>
-              <li>Verktyg för återhämtning mitt i arbetsdagen</li>
-              <li>Gemensamma spelregler i teamet för tempo, nåbarhet och AI</li>
-              <li>En 90-dagarsplan för chefer</li>
-              <li>Mätbar effekt med uppföljning efter tre månader</li>
+              <li>Ledarmodul</li>
+              <li>AI och hjärnan på jobbet</li>
             </ul>
-            <p class="note"><strong>Format:</strong> 4 träffar à 60–90 min, eller samlat under en heldag. Ledarmodul på cirka 3 timmar ingår som tillval.</p>
           </div>
         </div>
       </div>

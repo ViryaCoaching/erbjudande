@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hållbar prestation – program om stress och hälsa på jobbet | Virya Coaching</title>
+  <meta name="description" content="Ett program i fyra moduler om stress, mentalt välbefinnande och hälsa på arbetsplatsen, för team och chefer i tjänstesektorn.">
+  <link rel="canonical" href="https://viryacoaching.se/hallbar-prestation.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Virya Coaching">
+  <meta property="og:locale" content="sv_SE">
+  <meta property="og:title" content="Hållbar prestation – program om stress och hälsa på jobbet | Virya Coaching">
+  <meta property="og:description" content="Ett program i fyra moduler om stress, mentalt välbefinnande och hälsa på arbetsplatsen, för team och chefer i tjänstesektorn.">
+  <meta property="og:url" content="https://viryacoaching.se/hallbar-prestation.html">
+  <meta property="og:image" content="https://viryacoaching.se/img/hallbar-prestation-team.jpg">
+  <meta property="og:image:alt" content="Funda Denizhan i samtal med ett team runt ett mötesbord">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    /* ===== Webbplatsens grafiska profil (samma som startsidan och chefscoachingsidan) ===== */
+    :root {
+      color-scheme: light;
+      --orange: #ff914d;
+      --beige: #f8f4e3;
+      --white: #fffdf8;
+      --rosa: #ff6699;
+      --plum: #5a464c;
+      --plum-deep: #4a383e;
+      --on-plum: #F9EDE9;
+      --dark: #3a2a1f;
+      --muted: #6F5D50;
+      --border: #ece3d3;
+      --font-head: "Montserrat", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      --font-body: "Lato", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      --line: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 190' preserveAspectRatio='none'%3E%3Cpath d='M-20 150 C 180 60 300 190 470 120 C 600 66 610 20 560 30 C 510 42 540 120 640 128 C 800 140 900 40 1080 70 C 1240 96 1320 160 1460 90' fill='none' stroke='%23FF914D' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E");
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--white);
+      color: var(--dark);
+      font-family: var(--font-body);
+      font-size: 17px;
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; }
+    img { max-width: 100%; }
+    .wrap { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+    .section { padding: 88px 0; }
+    h1, h2, h3 { font-family: var(--font-head); text-wrap: balance; }
+    h2 { font-weight: 700; font-size: 2.15rem; line-height: 1.2; letter-spacing: -0.02em; margin: 0 0 28px; max-width: 680px; }
+    .kicker {
+      font-family: var(--font-head); text-transform: uppercase; letter-spacing: 0.12em;
+      font-size: 0.85rem; font-weight: 700; color: var(--orange); margin: 0 0 18px;
+    }
+    .section-lead { font-size: 1.12rem; max-width: 680px; margin: 0 0 20px; }
+    .punch { font-family: var(--font-head); font-weight: 700; font-size: 1.2rem; letter-spacing: -0.02em; margin: 28px 0 0; }
+    .note { color: var(--muted); max-width: 680px; margin: 48px 0 0; }
+    .placeholder-text { background: rgba(255, 145, 77, 0.18); padding: 0 6px; border-radius: 3px; }
+
+    /* Knappar */
+    .actions { display: flex; gap: 16px; flex-wrap: wrap; }
+    .btn {
+      display: inline-block; text-decoration: none; font-family: var(--font-head); font-weight: 700;
+      font-size: 0.98rem; padding: 14px 28px; border-radius: 999px;
+      transition: transform .15s ease, background .15s ease, border-color .15s ease;
+    }
+    .btn--primary { background: var(--orange); color: #2c1a12; }
+    .btn--primary:hover { background: #ffa568; transform: translateY(-1px); }
+    .btn--ghost { color: var(--on-plum); border: 1px solid rgba(249, 237, 233, 0.4); }
+    .btn--ghost:hover { border-color: rgba(249, 237, 233, 0.85); transform: translateY(-1px); }
+    .btn--large { padding: 17px 36px; font-size: 1.05rem; }
+
+    /* ===== Topp – beige och centrerad, som på coachingsidan ===== */
+    .hero {
+      position: relative; overflow: hidden;
+      background: var(--beige); color: var(--dark);
+      padding-bottom: 170px;
+    }
+    .hero::after {
+      content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 190px; pointer-events: none;
+      background: var(--line) no-repeat center bottom / 100% 100%;
+    }
+    .nav { padding-top: 28px; }
+    .logo { font-family: var(--font-head); font-weight: 700; font-size: 1.25rem; text-decoration: none; color: var(--dark); }
+    .logo span { color: var(--orange); font-weight: 600; }
+    .hero-grid { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 64px; align-items: center; padding-top: 80px; }
+    .hero h1 { font-weight: 800; font-size: 4.2rem; line-height: 1.05; letter-spacing: -0.035em; margin: 0 0 20px; }
+    .hero-sub { font-family: var(--font-head); font-weight: 700; font-size: 1.7rem; line-height: 1.3; letter-spacing: -0.02em; margin: 0 0 24px; }
+    .hero .lead { font-size: 1.12rem; margin: 0 0 36px; max-width: 540px; }
+        .hero-note { margin: 16px 0 0; font-size: 0.95rem; color: rgba(249, 237, 233, 0.7); }
+    .hero-photo img {
+      display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: cover; object-position: 40% center; border-radius: 4px;
+    }
+
+    /* ===== Känner du igen dig? ===== */
+    .two-col { display: grid; grid-template-columns: 0.8fr 1.2fr; gap: 64px; align-items: start; }
+    .two-col h2 { margin-bottom: 0; }
+    .question-lines { list-style: none; margin: 0; padding: 0; }
+    .question-lines li {
+      font-family: var(--font-head); font-weight: 600; font-size: 1.25rem; letter-spacing: -0.01em;
+      padding: 16px 0; border-bottom: 1px solid #e3d6c0;
+    }
+    .question-lines li:first-child { padding-top: 4px; }
+
+    /* ===== Upplägg ===== */
+    .offer-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; margin-top: 40px; }
+    .offer { background: var(--beige); border-left: 3px solid var(--orange); padding: 36px 32px; }
+    .offer:nth-child(2) { border-left-color: var(--plum); }
+    .offer-tag {
+      display: inline-block; font-family: var(--font-head); font-weight: 700; font-size: 0.78rem;
+      letter-spacing: 0.06em; text-transform: uppercase; color: #b5481f;
+      background: rgba(255, 145, 77, 0.16); border-radius: 999px; padding: 4px 12px; margin-bottom: 14px;
+    }
+    .offer .offer-title { font-size: 1.5rem; margin: 0 0 12px; }
+    .offer .for { font-weight: 700; margin: 0 0 14px; }
+    .offer p { margin: 0 0 14px; }
+    .offer .includes { margin: 0; color: var(--muted); font-size: 0.98rem; }
+    .flow { list-style: none; counter-reset: step; margin: 56px 0 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 28px; }
+    .flow li { counter-increment: step; }
+    .flow li::before {
+      content: counter(step); display: block; font-family: var(--font-head); font-weight: 800;
+      font-size: 2.2rem; line-height: 1; color: var(--orange); margin-bottom: 10px;
+    }
+    .flow h3 { font-size: 1.05rem; margin: 0 0 6px; }
+    .flow p { margin: 0; color: var(--muted); font-size: 0.98rem; }
+    .price-list { margin: 0 0 16px; padding-left: 1.2em; }
+    .price-note { margin: 20px 0 0; padding-left: 30px; max-width: 760px; color: var(--muted); }
+    .price-list li { margin-bottom: 4px; }
+    .price-box { margin-top: 48px; border-left: 2px solid var(--orange); padding: 4px 0 4px 28px; max-width: 760px; }
+    .price-box p { margin: 0 0 8px; }
+    .price-box p:last-child { margin: 0; }
+
+    /* ===== Avslutning ===== */
+    .closing { background: var(--beige); text-align: center; padding: 104px 0 88px; }
+    .closing h2 { font-size: 2.6rem; margin: 0 auto 24px; }
+    .closing__text { max-width: 600px; margin: 0 auto 12px; font-size: 1.12rem; }
+    .closing .actions { justify-content: center; margin-top: 36px; }
+    .closing .hero-note { color: var(--muted); }
+
+    /* ===== Sidfot ===== */
+    .footer { background: var(--plum); padding: 40px 0; text-align: center; }
+    .footer p { margin: 0; color: var(--on-plum); }
+    .footer .footer-company { font-weight: 700; }
+    .footer .footer-product { margin-top: 4px; color: rgba(249, 237, 233, 0.75); }
+
+    /* Mjuk intoning */
+    @media (prefers-reduced-motion: no-preference) {
+      .js .reveal { opacity: 0; transform: translateY(24px); transition: opacity .8s ease, transform .8s ease; }
+      .js .reveal.is-visible { opacity: 1; transform: none; }
+    }
+
+    @media (max-width: 960px) {
+      body { font-size: 16.5px; }
+      h2 { font-size: 1.75rem; }
+      .section { padding: 64px 0; }
+      .hero { padding-bottom: 130px; }
+      .hero::after { height: 120px; }
+      .hero-grid { grid-template-columns: 1fr; gap: 48px; padding-top: 48px; }
+      .hero h1 { font-size: 2.9rem; }
+      .hero-sub { font-size: 1.35rem; }
+      .hero-photo { max-width: 520px; }
+      .two-col, .about-split, .offer-grid { grid-template-columns: 1fr; gap: 32px; }
+      .model { grid-template-columns: 1fr; gap: 32px; }
+      .flow { grid-template-columns: 1fr 1fr; }
+      .about-photo { justify-self: start; max-width: 360px; }
+      .closing h2 { font-size: 2rem; }
+      .closing { padding: 72px 0 64px; }
+      .question-lines li { font-size: 1.1rem; }
+    }
+    @media (max-width: 520px) {
+      .flow { grid-template-columns: 1fr; }
+      .offer { padding: 28px 22px; }
+    }
+    /* ===== Centrerad topp, som på coachingsidan ===== */
+    .hero { text-align: center; }
+    .hero .nav { text-align: left; }
+    .hero .hero-inner { max-width: 820px; margin: 0 auto; padding-top: 88px; }
+    .hero .lead { margin: 0 auto 36px; max-width: 600px; }
+    .hero .actions { justify-content: center; }
+    .banner { padding-top: 72px; }
+    .banner img { display: block; width: 100%; aspect-ratio: 16 / 7; object-fit: cover; object-position: 40% 35%; border-radius: 4px; }
+    .crosslink { margin: 40px 0 0; font-size: 0.95rem; color: var(--muted); }
+    .crosslink a { font-family: var(--font-head); font-weight: 700; color: var(--orange); text-decoration: none; }
+    .crosslink a:hover { text-decoration: underline; }
+    @media (max-width: 960px) {
+      .hero .hero-inner { padding-top: 56px; }
+      .banner { padding-top: 48px; }
+      .banner img { aspect-ratio: 3 / 2; }
+    }
+    /* ===== Hållbar prestation ===== */
+    .hero .lead + .lead { margin-top: -16px; }
+    .banner img { object-position: center 10%; }
+    .two-col .section-lead:last-child { margin-bottom: 0; }
+    .levels { list-style: none; margin: 32px 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+    .levels li { border-left: 3px solid var(--orange); padding: 6px 0 6px 18px; font-family: var(--font-head); font-weight: 700; font-size: 1.15rem; }
+    .gives { background: var(--beige); }
+    .gives ul { list-style: none; margin: 0; padding: 0; }
+    .gives li { padding: 18px 0; border-bottom: 1px solid #e3d6c0; font-size: 1.12rem; }
+    .gives li:first-child { padding-top: 4px; }
+    .gives li:last-child { border-bottom: none; padding-bottom: 0; }
+    .modules { background: var(--plum); color: var(--on-plum); }
+    .modules .flow { margin-top: 40px; }
+    .modules .flow h3 { font-size: 1.15rem; line-height: 1.4; margin: 0; }
+    .offer-grid { margin-top: 0; }
+    .offer p:last-child { margin-bottom: 0; }
+    @media (max-width: 960px) { .levels { gap: 16px; } }
+    @media (max-width: 520px) { .levels { grid-template-columns: 1fr; } }
+  </style>
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+
+  <!-- ===== Topp ===== -->
+  <header class="hero">
+    <nav class="wrap nav">
+      <a class="logo" href="index.html">Virya <span>Coaching</span></a>
+    </nav>
+    <div class="wrap hero-inner">
+      <h1>Hållbar prestation</h1>
+      <p class="hero-sub">Ett program i fyra moduler om stress, mentalt välbefinnande och hälsa på arbetsplatsen</p>
+      <p class="lead">Stress är en naturlig reaktion som hjälper oss att möta krav och utmaningar. Men när den pågår länge utan återhämtning påverkar den hur vi mår, tänker och är mot varandra.</p>
+      <p class="lead">Mentalt välbefinnande är grunden för att vi ska kunna hantera påfrestningar, lära oss nytt och göra ett bra jobb. Med ett nervsystem i balans blir det lättare att lösa problem, tänka kreativt och samarbeta. Det vinner både människor och organisationer på.</p>
+      <div class="actions">
+        <a class="btn btn--primary" href="mailto:viryacoachingfunda@gmail.com?subject=H%C3%A5llbar%20prestation%20%E2%80%93%20boka%20samtal">Mejla mig</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===== Bild under toppen ===== -->
+    <div class="banner">
+      <div class="wrap">
+        <img src="img/hallbar-prestation-team.jpg" alt="Funda Denizhan i samtal med ett team runt ett mötesbord">
+      </div>
+    </div>
+
+    <!-- ===== Tre nivåer ===== -->
+    <section id="ansvar" class="section">
+      <div class="wrap two-col">
+        <h2>Stress är inte bara individens ansvar</h2>
+        <div>
+          <p class="section-lead">Var och en kan göra mycket för att hantera sin egen stress. Men organisationen och ledarskapet har ett stort ansvar för att skapa förhållanden där människor mår bra. Därför arbetar programmet på tre nivåer:</p>
+          <ul class="levels">
+            <li>Individ</li>
+            <li>Organisation</li>
+            <li>Ledarskap</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Det här ger programmet ===== -->
+    <section id="det-har-ger" class="section gives">
+      <div class="wrap two-col">
+        <h2>Det här ger programmet</h2>
+        <ul>
+          <li>Kunskap om vad stress är, hur den påverkar oss och vad som händer när den blir långvarig</li>
+          <li>Förståelse för hur stress uppstår på arbetsplatsen, och hur vi undviker att bli varandras stressorer</li>
+          <li>Insikt i hur tankar och beteenden påverkar stressen</li>
+          <li>Verktyg för återhämtning och för att skapa välmående och hälsa tillsammans</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== För vem? ===== -->
+    <section id="for-vem" class="section">
+      <div class="wrap two-col">
+        <h2>För vem?</h2>
+        <div>
+          <p class="section-lead">Programmet passar team, chefer och hela organisationer i tjänstesektorn, där mycket av arbetet bygger på fokus, samarbete och möten med människor. Det kan genomföras med ett sammanhållet team eller med en grupp från olika delar av verksamheten.</p>
+          <p class="section-lead">Det vänder sig också till er som ansvarar för HR eller arbetsmiljö och vill arbeta förebyggande med stress och hälsa.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Fyra moduler ===== -->
+    <section id="moduler" class="section modules">
+      <div class="wrap">
+        <h2>Fyra moduler</h2>
+        <ol class="flow">
+          <li><h3>Vad är stress och vad händer i kroppen?</h3></li>
+          <li><h3>Vårt mentala välbefinnande på jobbet</h3></li>
+          <li><h3>Tankar och beteenden som påverkar stress</h3></li>
+          <li><h3>Verktyg för stressreglering och återhämtning</h3></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===== Ledarmodul och AI ===== -->
+    <section id="fordjupning" class="section">
+      <div class="wrap offer-grid">
+        <article class="offer">
+          <h2 class="offer-title">Ledarmodul</h2>
+          <p>En separat modul för chefer om vanliga misstag och om vad som skapar trygghet, kreativitet och engagemang på arbetsplatsen.</p>
+        </article>
+        <article class="offer">
+          <h2 class="offer-title">AI och hjärnan på jobbet</h2>
+          <p>En fördjupning i hur AI påverkar fokus, omdöme och återhämtning, och hur vi kan använda tekniken på ett sätt som håller för hjärnan.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== Avslutning ===== -->
+    <section id="boka" class="section closing">
+      <div class="wrap">
+        <h2>Vill ni skapa bättre förutsättningar för hälsa och hållbar prestation hos er?</h2>
+        <div class="actions">
+          <a class="btn btn--primary btn--large" href="mailto:viryacoachingfunda@gmail.com?subject=H%C3%A5llbar%20prestation%20%E2%80%93%20boka%20samtal">Mejla mig</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <p class="footer-company">Virya Coaching AB</p>
+      <p class="footer-product">Hållbar prestation</p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var els = document.querySelectorAll('main section > .wrap');
+      if (!('IntersectionObserver' in window)) return;
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+          if (e.isIntersecting) { e.target.classList.add('is-visible'); io.unobserve(e.target); }
+        });
+      }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+      els.forEach(function (el) { el.classList.add('reveal'); io.observe(el); });
+    })();
+  </script>
+</body>
+</html>
